@@ -1,0 +1,30 @@
+name: ci
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+# Hosted runner on purpose: the repository is public, so a pull request from a fork must never run on our own runner.
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install ruff==0.17.0 pytest babel
+      - run: ruff check .
+      - run: ruff format --check .
+      # The branches the v16 tags are cut from: a text that upstream starts to translate turns the check red.
+      - name: The Ukrainian catalogues of Frappe 16 and ERPNext 16
+        run: |
+          mkdir -p "$RUNNER_TEMP/upstream"
+          curl -fsSL -o "$RUNNER_TEMP/upstream/frappe.uk.po" https://raw.githubusercontent.com/frappe/frappe/version-16/frappe/locale/uk.po
+          curl -fsSL -o "$RUNNER_TEMP/upstream/erpnext.uk.po" https://raw.githubusercontent.com/frappe/erpnext/version-16/erpnext/locale/uk.po
+      - run: pytest
+        env:
+          UPSTREAM_LOCALE: ${{ runner.temp }}/upstream

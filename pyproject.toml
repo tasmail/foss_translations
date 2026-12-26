@@ -1,0 +1,27 @@
+[project]
+name = "foss_translations"
+authors = [{ name = "Andrii Tkachenko", email = "foss@foss.ua" }]
+description = "Common Ukrainian Desk translations that the Frappe and ERPNext catalogues lack"
+requires-python = ">=3.10"
+readme = "README.md"
+license = { file = "LICENSE" }
+dynamic = ["version"]
+dependencies = []
+
+[build-system]
+requires = ["flit_core >=3.4,<4"]
+build-backend = "flit_core.buildapi"
+
+# Declared for bench, not as a pip dependency: pip could resolve the wrong `frappe` package from PyPI.
+[tool.bench.frappe-dependencies]
+frappe = ">=16.0.0,<17.0.0"
+
+[tool.ruff]
+line-length = 110
+target-version = "py310"
+
+[tool.ruff.format]
+indent-style = "tab"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

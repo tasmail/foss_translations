@@ -1,0 +1,253 @@
+1 filter applied,Застосовано 1 фільтр
+<strong>Total qty</strong> of the rows (<strong>{0}</strong>) does not match the <strong>Item Qty</strong> (<strong>{1}</strong>). Qty of the item will be changed to <strong>{0}</strong>. Are you sure want to proceed?,<strong>Загальна кількість</strong> у рядках (<strong>{0}</strong>) не збігається з <strong>кількістю номенклатури</strong> (<strong>{1}</strong>). Кількість номенклатури буде змінено на <strong>{0}</strong>. Продовжити?
+Accounts Payable Ageing,Старіння кредиторської заборгованості
+Accounts Receivable Ageing,Старіння дебіторської заборгованості
+"Accounts, Invoices, Taxation, and more.","Облік, рахунки, оподаткування та інше."
+Add an Existing Asset,Додати наявний актив
+Add Section with Tabs,Додати розділ із вкладками
+Add-ons,Доповнення
+Additional Discount per Stock Unit,Додаткова знижка на одиницю обліку
+Advanced Display Content,Додатковий вміст для відображення
+After payment completion redirect user to selected page.,Після завершення оплати перенаправити користувача на вибрану сторінку.
+Alerts and Notifications,Оповіщення та сповіщення
+Allow items not in stock to be added to cart,"Дозволити додавати в кошик номенклатуру, якої немає на складі"
+Allow Non Website Items in Cart Quotation,"Дозволити в кошику-пропозиції номенклатуру, якої немає на сайті"
+"Assets, Depreciations, Repairs, and more.","Активи, амортизація, ремонти та інше."
+Assign,Призначити
+Basis for tax calculation,База для розрахунку податку
+BOM Stock Report,Звіт про залишки за специфікаціями
+Broken Links Report,Звіт про непрацюючі посилання
+Browse Apps,Каталог додатків
+Cannot find {0} for Item {1},Не знайдено {0} для номенклатури {1}
+Check Stock Ledger,Перевірити книгу обліку запасів
+Check Stock Projected Qty,Перевірити прогнозовану кількість запасів
+Checkout Settings,Параметри оформлення замовлення
+Communication Channels,Канали зв’язку
+Company,Компанія
+Configure Account Settings,Налаштувати параметри обліку
+Configure Buying Settings.,Налаштувати параметри купівлі.
+Copy From Item Group,Копіювати з групи номенклатури
+Cost Centers for Budgeting and Analysis,Центри витрат для бюджетування й аналізу
+Could not reach the server. Please try again.,Не вдалося зв’язатися із сервером. Спробуйте ще раз.
+Create a Customer,Створити клієнта
+Create a Finished Good,Створити готовий виріб
+Create a Fixed Asset Item,Створити номенклатуру основного засобу
+Create a Product,Створити товар
+Create a Quotation,Створити комерційну пропозицію
+Create a Sales Item,Створити номенклатуру для продажу
+Create a Sales Order,Створити замовлення покупця
+Create a Supplier,Створити постачальника
+Create a Warehouse,Створити склад
+Create an Asset,Створити актив
+Create an Asset Category,Створити категорію активів
+Create an Asset Item,Створити номенклатуру активу
+Create an Item,Створити номенклатуру
+Create and Send Quotation,Створити й надіслати комерційну пропозицію
+Create first Purchase Order,Створити перше замовлення постачальнику
+Create Raw Materials,Створити сировину
+Create Your First Purchase Invoice,Створити перший рахунок постачальника
+Create your first Quotation,Створити першу комерційну пропозицію
+Create Your First Sales Invoice,Створити перший рахунок покупцю
+Create your first Sales Order,Створити перше замовлення покупця
+Create your first {0},Створити перший запис: {0}
+Define Asset Category,Визначити категорію активів
+Delivery Trends,Тенденції доставки
+Display Additional Information,Показувати додаткову інформацію
+Display Images,Показувати зображення
+Display Information,Показувати інформацію
+Display Settings,Параметри відображення
+Enable Attribute Filters,Увімкнути фільтри за атрибутами
+Enable Checkout,Увімкнути оформлення замовлення
+Enable Field Filters (Categories),Увімкнути фільтри за полями (категорії)
+Enable Recommendations,Увімкнути рекомендації
+Enable Redisearch,Увімкнути Redisearch
+Enable Reviews and Ratings,Увімкнути відгуки та рейтинги
+Enable Shopping Cart,Увімкнути кошик
+Enable Variant Selection,Увімкнути вибір варіантів
+Enable Wishlist,Увімкнути список бажань
+ERPNext Integrations,Інтеграції ERPNext
+Filters and Categories,Фільтри та категорії
+Finished Items,Готові вироби
+From Opportunity,З можливості
+From Prospect,З потенційного клієнта
+Guest Display Settings,Відображення для гостей
+Hide Price for Guest,Приховувати ціну від гостей
+Hide Variants,Приховувати варіанти
+"How much money sits in your bank accounts, month by month.","Скільки грошей на ваших банківських рахунках, по місяцях."
+How to Navigate in ERPNext,Як орієнтуватися в ERPNext
+Image Alternative Text,Альтернативний текст зображення
+Image Description,Опис зображення
+Import Data from Spreadsheet,Імпорт даних із таблиці
+Incoming Bills (Purchase Invoice),Вхідні рахунки (рахунок постачальника)
+Indicate that Item is available on backorder and not usually pre-stocked,"Позначає, що номенклатура доступна під замовлення й зазвичай не тримається на складі"
+Inter Company Purchase Invoice,Внутрішньогруповий рахунок постачальника
+Internal Customer,Внутрішній клієнт
+Internal Purchase Invoice,Внутрішній рахунок постачальника
+Introduction to Assets,Вступ до модуля «Активи»
+Introduction to CRM,Вступ до CRM
+Introduction to Selling,Вступ до модуля «Продаж»
+Introduction to Stock Entry,Вступ до руху запасів
+"Inventory, Warehouses, Analysis, and more.","Запаси, склади, аналітика та інше."
+Is Redisearch Loaded,Redisearch завантажено
+Item Search Settings,Параметри пошуку номенклатури
+Item Shortage Summary,Зведення про дефіцит номенклатури
+"Item, Customer, Supplier and Quotation","Номенклатура, клієнт, постачальник і комерційна пропозиція"
+Item-wise Annual Sales,Річні продажі за номенклатурою
+Items Catalogue,Каталог номенклатури
+Items to Order and Receive,Номенклатура до замовлення та отримання
+Items with higher ranking will be shown higher,Номенклатура з вищим рейтингом показується вище
+Lead / Customer / Supplier,Лід / клієнт / постачальник
+"Lead, Opportunity, Customer, and more.","Лід, можливість, клієнт та інше."
+Learn Accounting,Вивчити бухгалтерський облік
+Learn Inventory Management,Вивчити управління запасами
+Learn Manufacturing,Вивчити виробництво
+Learn Procurement,Вивчити закупівлі
+Learn Project Management,Вивчити управління проєктами
+Learn Sales Management,Вивчити управління продажами
+Let's begin your journey with ERPNext,Почнімо роботу з ERPNext
+Let's Set Up the Assets Module.,Налаштуймо модуль «Активи».
+Let's Set Up the Buying Module.,Налаштуймо модуль «Купівля».
+Let's Set Up the Manufacturing Module.,Налаштуймо модуль «Виробництво».
+Let's Set Up the Selling Module.,Налаштуймо модуль «Продаж».
+Let's Set Up the Stock Module.,Налаштуймо модуль «Інвентар».
+Let's Set Up Your Accounts and Taxes.,Налаштуймо бухгалтерський облік і податки.
+Let's Set Up Your CRM.,Налаштуймо CRM.
+"Link to redirect Guest on actions that need login such as add to cart, wishlist, etc. <b>E.g.: /login</b>","Посилання, на яке перенаправляється гість у діях, що потребують входу (додати в кошик, список бажань тощо). <b>Наприклад: /login</b>"
+List this Item in multiple groups on the website.,Показувати цю номенклатуру в кількох групах на сайті.
+Loading,Завантаження
+Location-wise Asset Value,Вартість активів за місцем
+Login Required to View Products,Для перегляду товарів потрібен вхід
+Manage Stock Movements,Керувати рухом запасів
+Manufacturing module is all set up!,Модуль «Виробництво» налаштовано!
+Masters,Довідники
+Masters &amp; Reports,Довідники та звіти
+Material Request Analysis,Аналіз заявок на матеріали
+Mention if non-standard Receivable account,"Вкажіть, якщо рахунок дебіторської заборгованості нестандартний"
+Models,Моделі
+Module Settings,Налаштування модуля
+More Options,Інші дії
+New Customer,Новий клієнт
+New Item,Нова номенклатура
+New Journal Entry,Новий запис журналу
+New Opportunity (Last 1 Month),Нові можливості (за останній місяць)
+New Payment Entry,Новий платіж
+Note: Please create Sales Orders from individual Quotations to select from among Alternative Items.,"Примітка: щоб вибрати з альтернативної номенклатури, створюйте замовлення покупця з кожної комерційної пропозиції окремо."
+Offers to Display,Пропозиції для показу
+Oldest Items,Найстаріша номенклатура
+On Backorder,Під замовлення
+Open <strong>Frappe Builder</strong>,Відкрити <strong>Frappe Builder</strong>
+Open ToDos,Відкриті завдання
+Opportunities via Campaigns,Можливості за кампаніями
+Opportunity Trends,Тенденції можливостей
+Orders to Bill,Продажі без рахунку
+Orders to Deliver,До відвантаження
+Overdue Sales Invoices,Прострочені рахунки клієнтам
+Payment Success Url,Адреса після успішної оплати
+Payments Made,Здійснено платежів
+Payments Received,Отримано платежів
+Permission Manager,Менеджер дозволів
+Posting / Transaction Date,Дата проведення / операції
+Prices will not be shown if Price List is not set,"Ціни не показуватимуться, якщо не вказано прайс-лист"
+Print Format Builder (New),Конструктор форматів друку (новий)
+Production Planning,Планування виробництва
+Products per Page,Товарів на сторінці
+"Products, Purchases, Analysis, and more.","Товари, закупівлі, аналітика та інше."
+"Products, Raw Materials, BOM, Work Order, and more.","Вироби, сировина, специфікація, виробниче замовлення та інше."
+"Products, Sales, Analysis, and more.","Товари, продажі, аналітика та інше."
+Purchase an Asset,Придбати актив
+Purchase an Asset Item,Придбати номенклатуру активу
+Purchases Billed,Отримано рахунків
+Purchases to Bill,Закупівлі без рахунку
+Purchases to Receive,До отримання
+Quick Access,Швидкий доступ
+Quotation Series,Серія комерційних пропозицій
+Ranking,Рейтинг
+Recommended Items,Рекомендована номенклатура
+Recommended/Similar Items,Рекомендовані/схожі товари
+Redirect on Action,Перенаправлення при дії
+Redisearch Warning,Попередження Redisearch
+Reports &amp; Masters,Звіти та довідники
+Review Chart of Accounts,Переглянути план рахунків
+Review Fixed Asset Accounts,Переглянути рахунки основних засобів
+Review Stock Settings,Переглянути параметри запасів
+Sales Invoiced,Виставлено рахунків
+Sales orders still waiting to be delivered or billed.,"Замовлення клієнтів, що очікують відвантаження або рахунку."
+Sales Orders to Bill,Замовлення без рахунку
+Sales Orders to Deliver,Замовлення до відвантаження
+Save Quotations as Draft,Зберігати комерційні пропозиції як чернетки
+Scrap & Process Loss,Брак і технологічні втрати
+Search and SEO,Пошук і SEO
+Search Index Fields,Поля індексу пошуку
+Set Up a Company,Налаштувати компанію
+Set up your Warehouse,Налаштувати склад
+Settings - {0},Налаштування: {0}
+Setup a Warehouse,Налаштувати склад
+Setup Your Letterhead,Налаштувати фірмовий бланк
+Short Description for List View,Короткий опис для списку
+Short Website Description,Короткий опис для сайту
+Show a slideshow at the top of the page,Показувати слайдшоу вгорі сторінки
+Show Apply Coupon Code,Показувати застосування промокоду
+Show Contact Us Button,Показувати кнопку «Зв’язатися з нами»
+Show Price,Показувати ціну
+Show Price in Quotation,Показувати ціну в комерційній пропозиції
+Show Public Attachments,Показувати публічні вкладення
+Show Stock Availability,Показувати наявність на складі
+Show Stock availability based on this warehouse.,Показувати наявність за цим складом.
+Show Stock Quantity,Показувати кількість на складі
+Social Login,Вхід через соціальні мережі
+Sort,Сортування
+Stock Information,Інформація про запаси
+Tabs,Вкладки
+Tax Masters,Податкові довідники
+"Tax-exclusive additional discount carried from a source document, per stock unit.","Додаткова знижка без податків, перенесена з документа-підстави, на одиницю обліку."
+Territory Wise Opportunity Count,Кількість можливостей за територіями
+Territory Wise Sales,Продажі за територіями
+The Accounts Module is all set up!,Модуль «Бухгалтерський облік» налаштовано!
+The Assets Module is all set up!,Модуль «Активи» налаштовано!
+The Buying Module is all set up!,Модуль «Купівля» налаштовано!
+The CRM Module is all set up!,CRM налаштовано!
+The field filters will also work as categories in the <b>Shop by Category</b> page.,Фільтри за полями працюватимуть і як категорії на сторінці <b>«Магазин за категоріями»</b>.
+The Selling Module is all set up!,Модуль «Продаж» налаштовано!
+The Stock Module is all set up!,Модуль «Інвентар» налаштовано!
+Tools,Інструменти
+Top Suppliers,Найкращі постачальники
+Total Active Items,Активна номенклатура
+Total Stock Value,Вартість запасів
+Track Material Request,Відстежувати заявку на матеріали
+Update Stock Opening Balance,Оновити початкові залишки запасів
+Updating Opening Balances,Оновлення початкових залишків
+Variants,Варіанти
+View Warehouses,Переглянути склади
+View Website Item,Переглянути товар на сайті
+Warehouse wise Stock Value,Вартість запасів за складами
+Website Content,Вміст сайту
+Website display name,Назва для показу на сайті
+Website Item Fields,Поля товару на сайті
+Website Item Groups,Групи товарів на сайті
+Website Item Name,Назва товару на сайті
+Website Warehouse,Склад для сайту
+Welcome Workspace,Стартова сторінка
+What you bill your customers each month.,"Сума рахунків, виставлених клієнтам, по місяцях."
+"What your stock is worth, by item group.",Вартість запасів за групами номенклатури.
+"Where your purchase orders stand: to receive, to bill, or done.","Стан замовлень постачальникам: до отримання, в очікуванні рахунку або виконано."
+Wiki Feedback,Відгуки Wiki
+Wiki Page Patches,Правки сторінок Wiki
+Wiki Page Revisions,Версії сторінок Wiki
+Wiki Pages,Сторінки Wiki
+Wiki Settings,Налаштування Wiki
+Wiki Space,Простір Wiki
+Won Opportunities,Виграні можливості
+You can use any valid Bootstrap 4 markup in this field. It will be shown on your Item Page.,У цьому полі можна використовувати будь-яку коректну розмітку Bootstrap 4. Вона показуватиметься на сторінці товару.
+You're ready to start your journey with ERPNext,Усе готово для початку роботи з ERPNext
+Your budgets against what you actually spent.,Бюджети порівняно з фактичними витратами.
+"Your customers, ranked by what you deliver to them.",Клієнти за обсягом відвантажень.
+"Your income and expenses over the year, and what's left as profit.","Ваші доходи та витрати за рік і прибуток, що залишився."
+{0} filters applied,Застосовано фільтрів: {0}
+{0} must be between 0 and 100,{0} має бути від 0 до 100
+{}  Available,{} доступно
+{}  To Deliver,{} до відвантаження
+{}  To Receive,{} до отримання
+{} Available,{} доступно
+{} Open,{} відкрито
+{} Pending,{} в очікуванні
+{} To Bill,{} в очікуванні рахунку
