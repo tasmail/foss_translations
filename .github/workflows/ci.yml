@@ -28,3 +28,20 @@ jobs:
       - run: pytest
         env:
           UPSTREAM_LOCALE: ${{ runner.temp }}/upstream
+
+  # The Press image installs the app with `bench get-app`, which runs `bench build --app`.
+  bench-build:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.14"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      - run: sudo apt-get update && sudo apt-get install -y --no-install-recommends libmysqlclient-dev pkg-config
+      - run: npm install -g yarn && pip install frappe-bench
+      - run: bench init --frappe-branch version-16 --skip-redis-config-generation --no-backups "$RUNNER_TEMP/frappe-bench"
+      - run: bench get-app "file://$GITHUB_WORKSPACE"
+        working-directory: ${{ runner.temp }}/frappe-bench
