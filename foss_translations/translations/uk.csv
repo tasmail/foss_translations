@@ -1,5 +1,7 @@
 1 filter applied,Застосовано 1 фільтр
 <strong>Total qty</strong> of the rows (<strong>{0}</strong>) does not match the <strong>Item Qty</strong> (<strong>{1}</strong>). Qty of the item will be changed to <strong>{0}</strong>. Are you sure want to proceed?,<strong>Загальна кількість</strong> у рядках (<strong>{0}</strong>) не збігається з <strong>кількістю номенклатури</strong> (<strong>{1}</strong>). Кількість номенклатури буде змінено на <strong>{0}</strong>. Продовжити?
+A client I'm consulting for,"Клієнт, якого я консультую"
+A company I work for,"Компанія, у якій я працюю"
 Accounts Payable Ageing,Старіння кредиторської заборгованості
 Accounts Receivable Ageing,Старіння дебіторської заборгованості
 "Accounts, Invoices, Taxation, and more.","Облік, рахунки, оподаткування та інше."
@@ -26,6 +28,7 @@ Communication Channels,Канали зв’язку
 Company,Компанія
 Configure Account Settings,Налаштувати параметри обліку
 Configure Buying Settings.,Налаштувати параметри купівлі.
+Construction / Real Estate,Будівництво / нерухомість
 Copy From Item Group,Копіювати з групи номенклатури
 Cost Centers for Budgeting and Analysis,Центри витрат для бюджетування й аналізу
 Could not reach the server. Please try again.,Не вдалося зв’язатися із сервером. Спробуйте ще раз.
@@ -56,6 +59,7 @@ Display Additional Information,Показувати додаткову інфо�
 Display Images,Показувати зображення
 Display Information,Показувати інформацію
 Display Settings,Параметри відображення
+E-commerce,Електронна комерція
 Enable Attribute Filters,Увімкнути фільтри за атрибутами
 Enable Checkout,Увімкнути оформлення замовлення
 Enable Field Filters (Categories),Увімкнути фільтри за полями (категорії)
@@ -66,11 +70,14 @@ Enable Shopping Cart,Увімкнути кошик
 Enable Variant Selection,Увімкнути вибір варіантів
 Enable Wishlist,Увімкнути список бажань
 ERPNext Integrations,Інтеграції ERPNext
+Excel / Spreadsheets,Excel / електронні таблиці
 Filters and Categories,Фільтри та категорії
 Finished Items,Готові вироби
+Food & Beverage,Продукти харчування та напої
 From Opportunity,З можливості
 From Prospect,З потенційного клієнта
 Guest Display Settings,Відображення для гостей
+Healthcare,Охорона здоров'я
 Hide Price for Guest,Приховувати ціну від гостей
 Hide Variants,Приховувати варіанти
 "How much money sits in your bank accounts, month by month.","Скільки грошей на ваших банківських рахунках, по місяцях."
@@ -126,12 +133,14 @@ Mention if non-standard Receivable account,"Вкажіть, якщо рахун�
 Models,Моделі
 Module Settings,Налаштування модуля
 More Options,Інші дії
+My own business,Мій власний бізнес
 New Customer,Новий клієнт
 New Item,Нова номенклатура
 New Journal Entry,Новий запис журналу
 New Opportunity (Last 1 Month),Нові можливості (за останній місяць)
 New Payment Entry,Новий платіж
 Note: Please create Sales Orders from individual Quotations to select from among Alternative Items.,"Примітка: щоб вибрати з альтернативної номенклатури, створюйте замовлення покупця з кожної комерційної пропозиції окремо."
+Nothing yet - starting fresh,Поки нічого - починаю з нуля
 Offers to Display,Пропозиції для показу
 Oldest Items,Найстаріша номенклатура
 On Backorder,Під замовлення
@@ -167,6 +176,7 @@ Recommended/Similar Items,Рекомендовані/схожі товари
 Redirect on Action,Перенаправлення при дії
 Redisearch Warning,Попередження Redisearch
 Reports &amp; Masters,Звіти та довідники
+Retail,Роздрібна торгівля
 Review Chart of Accounts,Переглянути план рахунків
 Review Fixed Asset Accounts,Переглянути рахунки основних засобів
 Review Stock Settings,Переглянути параметри запасів
@@ -178,6 +188,7 @@ Save Quotations as Draft,Зберігати комерційні пропози�
 Scrap & Process Loss,Брак і технологічні втрати
 Search and SEO,Пошук і SEO
 Search Index Fields,Поля індексу пошуку
+Services / Consulting,Послуги / консалтинг
 Set Up a Company,Налаштувати компанію
 Set up your Warehouse,Налаштувати склад
 Settings - {0},Налаштування: {0}
@@ -196,10 +207,12 @@ Show Stock availability based on this warehouse.,Показувати наявн
 Show Stock Quantity,Показувати кількість на складі
 Social Login,Вхід через соціальні мережі
 Sort,Сортування
+Standard with Numbers,Стандартний з номерами рахунків
 Stock Information,Інформація про запаси
 Tabs,Вкладки
 Tax Masters,Податкові довідники
 "Tax-exclusive additional discount carried from a source document, per stock unit.","Додаткова знижка без податків, перенесена з документа-підстави, на одиницю обліку."
+Technology / Software,Технології / програмне забезпечення
 Territory Wise Opportunity Count,Кількість можливостей за територіями
 Territory Wise Sales,Продажі за територіями
 The Accounts Module is all set up!,Модуль «Бухгалтерський облік» налаштовано!
@@ -230,6 +243,7 @@ Welcome Workspace,Стартова сторінка
 What you bill your customers each month.,"Сума рахунків, виставлених клієнтам, по місяцях."
 "What your stock is worth, by item group.",Вартість запасів за групами номенклатури.
 "Where your purchase orders stand: to receive, to bill, or done.","Стан замовлень постачальникам: до отримання, в очікуванні рахунку або виконано."
+Wholesale / Distribution,Оптова торгівля / дистрибуція
 Wiki Feedback,Відгуки Wiki
 Wiki Page Patches,Правки сторінок Wiki
 Wiki Page Revisions,Версії сторінок Wiki
