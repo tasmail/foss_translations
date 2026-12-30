@@ -1,4 +1,4 @@
-"""The rows of `uk.csv` and `de.csv` only fill the gaps of the Frappe and ERPNext catalogues of version 16.
+"""The rows of `uk.csv`, `de.csv` and `ru.csv` only fill the gaps of the Frappe and ERPNext catalogues of version 16.
 
 Frappe merges the catalogues of the installed apps in install order (`frappe.translate.get_translations_from_apps`):
 a row for a text that `frappe/locale/<lang>.po` or `erpnext/locale/<lang>.po` already translates would replace the
@@ -18,6 +18,7 @@ TRANSLATIONS = Path(__file__).resolve().parent.parent / "foss_translations" / "t
 EXCEPTIONS = {
 	"uk": {"Total Active Items", "Total Stock Value", "Sales Orders to Deliver", "Sales Orders to Bill"},
 	"de": set(),
+	"ru": set(),
 }
 
 
