@@ -2,6 +2,7 @@
 <strong>Total qty</strong> of the rows (<strong>{0}</strong>) does not match the <strong>Item Qty</strong> (<strong>{1}</strong>). Qty of the item will be changed to <strong>{0}</strong>. Are you sure want to proceed?,<strong>Загальна кількість</strong> у рядках (<strong>{0}</strong>) не збігається з <strong>кількістю номенклатури</strong> (<strong>{1}</strong>). Кількість номенклатури буде змінено на <strong>{0}</strong>. Продовжити?
 A client I'm consulting for,"Клієнт, якого я консультую"
 A company I work for,"Компанія, у якій я працюю"
+"A transaction for customer {0} is blocked by its credit limit. Current outstanding: {1}, credit limit: {2}","Операцію для клієнта {0} заблоковано через кредитний ліміт. Поточна заборгованість: {1}, кредитний ліміт: {2}"
 Accounts Payable Ageing,Старіння кредиторської заборгованості
 Accounts Receivable Ageing,Старіння дебіторської заборгованості
 "Accounts, Invoices, Taxation, and more.","Облік, рахунки, оподаткування та інше."
@@ -11,24 +12,41 @@ Add-ons,Доповнення
 Additional Discount per Stock Unit,Додаткова знижка на одиницю обліку
 Advanced Display Content,Додатковий вміст для відображення
 After payment completion redirect user to selected page.,Після завершення оплати перенаправити користувача на вибрану сторінку.
+Against Bill,За рахунком
 Alerts and Notifications,Оповіщення та сповіщення
 Allow items not in stock to be added to cart,"Дозволити додавати в кошик номенклатуру, якої немає на складі"
 Allow Non Website Items in Cart Quotation,"Дозволити в кошику-пропозиції номенклатуру, якої немає на сайті"
+As on {0},Станом на {0}
+"As per our books of account, the balance in your account as on {0} is {1} {2} ({3}).",За даними нашого обліку сальдо за вашим рахунком станом на {0} становить {1} {2} ({3}).
 "Assets, Depreciations, Repairs, and more.","Активи, амортизація, ремонти та інше."
 Assign,Призначити
+Authorised Signatory,Уповноважений підписант
+Balance Confirmation,Підтвердження сальдо
+Balance due from you as on {0},Ваша заборгованість перед нами станом на {0}
+Balance payable to you as on {0},Наша заборгованість перед вами станом на {0}
+Bank Book,Банківська книга
 Basis for tax calculation,База для розрахунку податку
+Bill,Рахунок
+Bill Amount,Сума рахунку
+Bill To,Платник
+Bill-wise Pending,Неоплачені рахунки
+Billed To,Платник
 BOM Stock Report,Звіт про залишки за специфікаціями
 Broken Links Report,Звіт про непрацюючі посилання
 Browse Apps,Каталог додатків
+By,Від
 Cannot find {0} for Item {1},Не знайдено {0} для номенклатури {1}
+Cash Book,Касова книга
 Check Stock Ledger,Перевірити книгу обліку запасів
 Check Stock Projected Qty,Перевірити прогнозовану кількість запасів
 Checkout Settings,Параметри оформлення замовлення
 Communication Channels,Канали зв’язку
 Company,Компанія
+Computer-generated document · Printed on {0},Документ сформовано автоматично · Надруковано {0}
 Configure Account Settings,Налаштувати параметри обліку
 Configure Buying Settings.,Налаштувати параметри купівлі.
 Construction / Real Estate,Будівництво / нерухомість
+Contra,Контрзапис
 Copy From Item Group,Копіювати з групи номенклатури
 Cost Centers for Budgeting and Analysis,Центри витрат для бюджетування й аналізу
 Could not reach the server. Please try again.,Не вдалося зв’язатися із сервером. Спробуйте ще раз.
@@ -53,12 +71,19 @@ Create your first Quotation,Створити першу комерційну п�
 Create Your First Sales Invoice,Створити перший рахунок покупцю
 Create your first Sales Order,Створити перше замовлення покупця
 Create your first {0},Створити перший запис: {0}
+Customer's PO No,Номер замовлення клієнта
+Day Book,Журнал операцій за день
+days,днів
+"Dear Sir/Madam,",Шановні пані та панове!
 Define Asset Category,Визначити категорію активів
+Deliver By,Доставити до
 Delivery Trends,Тенденції доставки
+Depot,Депо
 Display Additional Information,Показувати додаткову інформацію
 Display Images,Показувати зображення
 Display Information,Показувати інформацію
 Display Settings,Параметри відображення
+Due On,Сплатити до
 E-commerce,Електронна комерція
 Enable Attribute Filters,Увімкнути фільтри за атрибутами
 Enable Checkout,Увімкнути оформлення замовлення
@@ -76,6 +101,7 @@ Finished Items,Готові вироби
 Food & Beverage,Продукти харчування та напої
 From Opportunity,З можливості
 From Prospect,З потенційного клієнта
+GSTIN,Податковий номер
 Guest Display Settings,Відображення для гостей
 Healthcare,Охорона здоров'я
 Hide Price for Guest,Приховувати ціну від гостей
@@ -94,7 +120,10 @@ Introduction to Assets,Вступ до модуля «Активи»
 Introduction to CRM,Вступ до CRM
 Introduction to Selling,Вступ до модуля «Продаж»
 Introduction to Stock Entry,Вступ до руху запасів
+Invalid Print Format,Неправильна друкована форма
 "Inventory, Warehouses, Analysis, and more.","Запаси, склади, аналітика та інше."
+Invoice No.,Номер рахунку-фактури
+Invoice Total,Сума рахунку-фактури
 Is Redisearch Loaded,Redisearch завантажено
 Item Search Settings,Параметри пошуку номенклатури
 Item Shortage Summary,Зведення про дефіцит номенклатури
@@ -103,6 +132,7 @@ Item-wise Annual Sales,Річні продажі за номенклатурою
 Items Catalogue,Каталог номенклатури
 Items to Order and Receive,Номенклатура до замовлення та отримання
 Items with higher ranking will be shown higher,Номенклатура з вищим рейтингом показується вище
+Journal,Запис журналу
 Lead / Customer / Supplier,Лід / клієнт / постачальник
 "Lead, Opportunity, Customer, and more.","Лід, можливість, клієнт та інше."
 Learn Accounting,Вивчити бухгалтерський облік
@@ -139,6 +169,16 @@ New Item,Нова номенклатура
 New Journal Entry,Новий запис журналу
 New Opportunity (Last 1 Month),Нові можливості (за останній місяць)
 New Payment Entry,Новий платіж
+Nil,Немає
+No invoices in this period,За цей період немає рахунків-фактур
+No pending balance to confirm,Немає сальдо для підтвердження
+No pending bills,Немає неоплачених рахунків
+No pending orders,Немає невиконаних замовлень
+No purchase invoices in this period,За цей період немає рахунків-фактур на покупку
+No stock in hand,Немає запасів на складі
+No transactions in this period,За цей період немає операцій
+No vouchers in this period,За цей період немає документів
+Not Due,Не прострочено
 Note: Please create Sales Orders from individual Quotations to select from among Alternative Items.,"Примітка: щоб вибрати з альтернативної номенклатури, створюйте замовлення покупця з кожної комерційної пропозиції окремо."
 Nothing yet - starting fresh,Поки нічого - починаю з нуля
 Offers to Display,Пропозиції для показу
@@ -150,11 +190,21 @@ Opportunities via Campaigns,Можливості за кампаніями
 Opportunity Trends,Тенденції можливостей
 Orders to Bill,Продажі без рахунку
 Orders to Deliver,До відвантаження
+Original Invoice,Початковий рахунок-фактура
+Our books show {0} ________________ Dr / Cr.,За даними нашого обліку: {0} ________________ Дт / Кт.
 Overdue Sales Invoices,Прострочені рахунки клієнтам
+Particulars,Опис операції
+Payment Advice,Повідомлення про оплату
 Payment Success Url,Адреса після успішної оплати
 Payments Made,Здійснено платежів
 Payments Received,Отримано платежів
+PDC (Draft),Чек із майбутньою датою (чернетка)
+Pending bills as on {0},Неоплачені рахунки станом на {0}
+Pending Value,Вартість залишку
 Permission Manager,Менеджер дозволів
+Pick one party or one account in the report filters to print a ledger statement with running balance.,"Щоб надрукувати виписку з поточним сальдо, виберіть у фільтрах звіту одного контрагента або один рахунок."
+"Please confirm this balance by {0}. If it does not agree with your books, please send us your statement of account for the period so that we can reconcile the difference.","Просимо підтвердити це сальдо до {0}. Якщо воно не збігається з вашим обліком, надішліть нам вашу виписку з рахунку за цей період, щоб ми могли звірити розбіжності."
+"Please resolve the errors in the Error Log, then book the failed invoices with a new Process Deferred Accounting. Failed run: {0}","Усуньте помилки з журналу помилок, а потім проведіть невдалі рахунки новим документом «Обробка обліку майбутніх періодів». Невдалий запуск: {0}"
 Posting / Transaction Date,Дата проведення / операції
 Prices will not be shown if Price List is not set,"Ціни не показуватимуться, якщо не вказано прайс-лист"
 Print Format Builder (New),Конструктор форматів друку (новий)
@@ -163,24 +213,33 @@ Products per Page,Товарів на сторінці
 "Products, Purchases, Analysis, and more.","Товари, закупівлі, аналітика та інше."
 "Products, Raw Materials, BOM, Work Order, and more.","Вироби, сировина, специфікація, виробниче замовлення та інше."
 "Products, Sales, Analysis, and more.","Товари, продажі, аналітика та інше."
+PROFORMA INVOICE,РАХУНОК-ПРОФОРМА
 Purchase an Asset,Придбати актив
 Purchase an Asset Item,Придбати номенклатуру активу
+Purchase Orders Outstanding,Невиконані замовлення на купівлю
 Purchases Billed,Отримано рахунків
 Purchases to Bill,Закупівлі без рахунку
 Purchases to Receive,До отримання
 Quick Access,Швидкий доступ
 Quotation Series,Серія комерційних пропозицій
+Rack,Стелаж
 Ranking,Рейтинг
+Receipt No,Номер чека
 Recommended Items,Рекомендована номенклатура
 Recommended/Similar Items,Рекомендовані/схожі товари
 Redirect on Action,Перенаправлення при дії
 Redisearch Warning,Попередження Redisearch
+Reference / Cheque Date,Дата чека / документа-підстави
+Reference / Cheque No.,Номер чека / документа-підстави
+"Replies to this email do not reach {0}. To reply, open the document.","{0} не отримає відповіді на цей лист. Щоб відповісти, відкрийте документ."
 Reports &amp; Masters,Звіти та довідники
 Retail,Роздрібна торгівля
+Return Invoice,Повернення чека
 Review Chart of Accounts,Переглянути план рахунків
 Review Fixed Asset Accounts,Переглянути рахунки основних засобів
 Review Stock Settings,Переглянути параметри запасів
 Sales Invoiced,Виставлено рахунків
+Sales Orders Outstanding,Невиконані замовлення на продаж
 Sales orders still waiting to be delivered or billed.,"Замовлення клієнтів, що очікують відвантаження або рахунку."
 Sales Orders to Bill,Замовлення без рахунку
 Sales Orders to Deliver,Замовлення до відвантаження
@@ -205,26 +264,39 @@ Show Public Attachments,Показувати публічні вкладення
 Show Stock Availability,Показувати наявність на складі
 Show Stock availability based on this warehouse.,Показувати наявність за цим складом.
 Show Stock Quantity,Показувати кількість на складі
+"Signature, name and stamp","Підпис, ПІБ і печатка"
 Social Login,Вхід через соціальні мережі
 Sort,Сортування
+SR.No,Серійний номер
 Standard with Numbers,Стандартний з номерами рахунків
+Statement of Account,Виписка з рахунку
 Stock Information,Інформація про запаси
+Sub Total,Проміжний підсумок
+Subject: Confirmation of balance as on {0},Тема: підтвердження сальдо станом на {0}
+Supplier Invoice No.,Номер рахунку постачальника
 Tabs,Вкладки
 Tax Masters,Податкові довідники
 "Tax-exclusive additional discount carried from a source document, per stock unit.","Додаткова знижка без податків, перенесена з документа-підстави, на одиницю обліку."
+Taxable Value,Оподатковувана вартість
 Technology / Software,Технології / програмне забезпечення
 Territory Wise Opportunity Count,Кількість можливостей за територіями
 Territory Wise Sales,Продажі за територіями
+"Thank you, please visit again.","Дякуємо, завітайте до нас знову."
 The Accounts Module is all set up!,Модуль «Бухгалтерський облік» налаштовано!
 The Assets Module is all set up!,Модуль «Активи» налаштовано!
 The Buying Module is all set up!,Модуль «Купівля» налаштовано!
 The CRM Module is all set up!,CRM налаштовано!
 The field filters will also work as categories in the <b>Shop by Category</b> page.,Фільтри за полями працюватимуть і як категорії на сторінці <b>«Магазин за категоріями»</b>.
+The list of pending bills is given below.,Перелік неоплачених рахунків наведено нижче.
 The Selling Module is all set up!,Модуль «Продаж» налаштовано!
 The Stock Module is all set up!,Модуль «Інвентар» налаштовано!
+This amount is in full / part settlement of the listed bills,Ця сума є повною / частковою оплатою наведених рахунків
+This amount is payable by us to you.,Цю суму ми винні вам.
+This amount is receivable by us from you.,Цю суму ви винні нам.
 Tools,Інструменти
 Top Suppliers,Найкращі постачальники
 Total Active Items,Активна номенклатура
+Total Excl. Tax,Разом без податку
 Total Stock Value,Вартість запасів
 Track Material Request,Відстежувати заявку на матеріали
 Update Stock Opening Balance,Оновити початкові залишки запасів
@@ -232,7 +304,11 @@ Updating Opening Balances,Оновлення початкових залишкі
 Variants,Варіанти
 View Warehouses,Переглянути склади
 View Website Item,Переглянути товар на сайті
+Voucher Date,Дата документа
+Voucher No.,Номер документа
+Warehouse Stock Summary,Зведення запасів за складами
 Warehouse wise Stock Value,Вартість запасів за складами
+We confirm the above balance.,Підтверджуємо зазначене вище сальдо.
 Website Content,Вміст сайту
 Website display name,Назва для показу на сайті
 Website Item Fields,Поля товару на сайті
@@ -254,10 +330,20 @@ Won Opportunities,Виграні можливості
 You can use any valid Bootstrap 4 markup in this field. It will be shown on your Item Page.,У цьому полі можна використовувати будь-яку коректну розмітку Bootstrap 4. Вона показуватиметься на сторінці товару.
 You're ready to start your journey with ERPNext,Усе готово для початку роботи з ERPNext
 Your budgets against what you actually spent.,Бюджети порівняно з фактичними витратами.
+Your confirmation,Ваше підтвердження
 "Your customers, ranked by what you deliver to them.",Клієнти за обсягом відвантажень.
 "Your income and expenses over the year, and what's left as profit.","Ваші доходи та витрати за рік і прибуток, що залишився."
+Your password was changed by {0},Ваш пароль змінено користувачем {0}
+{0} and above,{0} і більше
+{0} bill,Рахунків: {0}
+{0} bills,Рахунків: {0}
 {0} filters applied,Застосовано фільтрів: {0}
+{0} invoice,Рахунків-фактур: {0}
+{0} item,Елементів: {0}
 {0} must be between 0 and 100,{0} має бути від 0 до 100
+{0} order,Замовлень: {0}
+{0} voucher,Документів: {0}
+{0} vouchers,Документів: {0}
 {}  Available,{} доступно
 {}  To Deliver,{} до відвантаження
 {}  To Receive,{} до отримання

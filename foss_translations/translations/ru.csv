@@ -1,0 +1,126 @@
+"A transaction for customer {0} is blocked by its credit limit. Current outstanding: {1}, credit limit: {2}","Операция для клиента {0} заблокирована из-за кредитного лимита. Текущая задолженность: {1}, кредитный лимит: {2}"
+Against Bill,По счету
+As on {0},По состоянию на {0}
+"As per our books of account, the balance in your account as on {0} is {1} {2} ({3}).",По данным нашего учета сальдо по вашему счету на {0} составляет {1} {2} ({3}).
+Authorised Signatory,Уполномоченное лицо
+Balance Confirmation,Подтверждение сальдо
+Balance due from you as on {0},Ваша задолженность перед нами на {0}
+Balance payable to you as on {0},Наша задолженность перед вами на {0}
+Bank Book,Банковская книга
+Bill,Счет
+Bill Amount,Сумма счета
+Bill To,Плательщик
+Bill-wise Pending,Неоплаченные счета
+Billed To,Плательщик
+By,От
+Cash Book,Кассовая книга
+Click below to login.,"Нажмите ниже, чтобы войти."
+Click below to reset your password.,"Нажмите ниже, чтобы сбросить пароль."
+Company,Организация
+Complete registration,Завершить регистрацию
+Computer-generated document · Printed on {0},Документ сформирован автоматически · Напечатано {0}
+Contra,Внутренняя проводка
+Customer's PO No,Номер заказа клиента
+Day Book,Журнал операций за день
+days,дн.
+"Dear Sir/Madam,",Уважаемые дамы и господа!
+Deliver By,Поставить до
+Depot,Депо
+Due On,Оплатить до
+Enter this code to complete your login.,"Введите этот код, чтобы завершить вход."
+"Hi {0}, an account has been created for you at {1}. Before you can log in, you'll need to set your password.","Здравствуйте, {0}! Для вас создана учетная запись на {1}. Чтобы войти, сначала задайте пароль."
+If this was you:,Если это были вы:
+If this wasn't you:,Если это были не вы:
+"If you didn't request this code, you can safely ignore this email.","Если вы не запрашивали этот код, просто проигнорируйте это письмо."
+"If you didn't request this, you can safely ignore this email. Your account is safe.","Если вы этого не запрашивали, просто проигнорируйте это письмо. Ваша учетная запись в безопасности."
+"If you didn't request this, you can safely ignore this email. Your password won't be changed.","Если вы этого не запрашивали, просто проигнорируйте это письмо. Ваш пароль не будет изменен."
+"If you weren't expecting this account, you can safely ignore this email.","Если вы не ожидали эту учетную запись, просто проигнорируйте это письмо."
+"If you weren't expecting this, you can safely ignore this email.","Если вы этого не ожидали, просто проигнорируйте это письмо."
+Invalid Print Format,Недопустимый формат печати
+Invoice No.,Номер счета-фактуры
+Invoice Total,Сумма счета-фактуры
+IP address:,IP-адрес:
+It expires in 1 minute.,Срок его действия истекает через 1 минуту.
+It expires in {0} minutes.,Срок его действия истекает через {0} мин.
+Journal,Запись в журнале
+New login to the Administrator account,Новый вход в учетную запись администратора
+Nil,Нет
+No invoices in this period,За этот период нет счетов-фактур
+No pending balance to confirm,Нет сальдо для подтверждения
+No pending bills,Нет неоплаченных счетов
+No pending orders,Нет невыполненных заказов
+No purchase invoices in this period,За этот период нет счетов на покупку
+No stock in hand,Нет запасов на складе
+No transactions in this period,За этот период нет операций
+No vouchers in this period,За этот период нет документов
+Not Due,Не просрочено
+Or copy and paste:,Или скопируйте и вставьте:
+Original Invoice,Исходный счет
+Our books show {0} ________________ Dr / Cr.,По данным нашего учета: {0} ________________ Дт / Кт.
+Payment Advice,Уведомление об оплате
+PDC (Draft),Чек с будущей датой (черновик)
+Pending bills as on {0},Неоплаченные счета на {0}
+Pending Value,Стоимость остатка
+Pick one party or one account in the report filters to print a ledger statement with running balance.,"Чтобы напечатать выписку с текущим сальдо, выберите в фильтрах отчета одного контрагента или один счет."
+"Please confirm this balance by {0}. If it does not agree with your books, please send us your statement of account for the period so that we can reconcile the difference.","Просим подтвердить это сальдо до {0}. Если оно не совпадает с вашим учетом, пришлите нам вашу выписку по счету за этот период, чтобы мы могли сверить расхождения."
+"Please resolve the errors in the Error Log, then book the failed invoices with a new Process Deferred Accounting. Failed run: {0}","Устраните ошибки из журнала ошибок, затем проведите неудавшиеся счета новым документом «Обработка отложенного учета». Неудачный запуск: {0}"
+PROFORMA INVOICE,СЧЁТ-ПРОФОРМА
+Purchase Orders Outstanding,Невыполненные заказы на покупку
+Rack,Стеллаж
+Receipt No,Номер чека
+Reference / Cheque Date,Дата чека / документа
+Reference / Cheque No.,Номер чека / документа
+"Replies to this email do not reach {0}. To reply, open the document.","{0} не получит ответы на это письмо. Чтобы ответить, откройте документ."
+Report {0} failed to generate.,Не удалось сформировать отчет {0}.
+Report {0} is ready.,Отчет {0} готов.
+Reset password,Сбросить пароль
+Return Invoice,Счет на возврат
+Sales Orders Outstanding,Невыполненные заказы на продажу
+Set up your authenticator app,Настройте приложение для аутентификации
+"Signature, name and stamp","Подпись, ФИО и печать"
+SR.No,Серийный номер
+Statement of Account,Выписка по счету
+Sub Total,Промежуточный итог
+Subject: Confirmation of balance as on {0},Тема: подтверждение сальдо на {0}
+Supplier Invoice No.,Номер счета поставщика
+Supplier Scorecard standing of {0}: {1},Рейтинг поставщика {0} в оценочной карте: {1}
+Taxable Value,Налогооблагаемая стоимость
+"Thank you, please visit again.","Спасибо, приходите к нам снова."
+The Administrator account may be compromised. Change the Administrator password immediately.,Учетная запись администратора могла быть скомпрометирована. Немедленно смените пароль администратора.
+The link expires in 1 minute.,Срок действия ссылки истекает через 1 минуту.
+The link expires in {0} minutes.,Срок действия ссылки истекает через {0} мин.
+The list of pending bills is given below.,Перечень неоплаченных счетов приведен ниже.
+The Supplier Scorecard standing of {0} is now {1}.,Текущий рейтинг поставщика {0} в оценочной карте: {1}.
+There is nothing else you need to do.,Больше ничего делать не нужно.
+This amount is in full / part settlement of the listed bills,Эта сумма является полной / частичной оплатой перечисленных счетов
+This amount is payable by us to you.,Эту сумму мы должны вам.
+This amount is receivable by us from you.,Эту сумму вы должны нам.
+This invitation expires in 1 day.,Срок действия этого приглашения истекает через 1 день.
+This invitation expires in {0} days.,Срок действия этого приглашения истекает через {0} дн.
+This invitation has expired,Срок действия этого приглашения истек
+Total Excl. Tax,Итого без налога
+Typst block — content appears in the PDF,Блок Typst — содержимое появится в PDF
+Unsubscribe from this campaign,Отписаться от этой кампании
+Voucher Date,Дата документа
+Voucher No.,Номер документа
+Warehouse Stock Summary,Сводка запасов по складам
+We confirm the above balance.,Подтверждаем указанное выше сальдо.
+You're invited to join {0},Вас приглашают присоединиться к {0}
+Your confirmation,Ваше подтверждение
+Your invitation has been cancelled,Ваше приглашение отменено
+Your invitation to join {0} is no longer valid. Ask your team to send a new invitation if you'd still like to join.,"Ваше приглашение присоединиться к {0} больше не действует. Если вы все еще хотите присоединиться, попросите коллег отправить новое приглашение."
+"Your invitation to join {0} was cancelled by the site administrator. If this was a mistake, reach out to your team to request a new invitation.","Администратор сайта отменил ваше приглашение присоединиться к {0}. Если это ошибка, попросите у коллег новое приглашение."
+Your password was changed by {0},Ваш пароль изменен пользователем {0}
+Your verification code,Ваш код подтверждения
+{0} and above,{0} и более
+{0} bill,Счетов: {0}
+{0} bills,Счетов: {0}
+{0} Error: {1},{0} Ошибка: {1}
+{0} has invited you to join {1}.,{0} приглашает вас присоединиться к {1}.
+{0} invoice,Счетов-фактур: {0}
+{0} item,Элементов: {0}
+{0} items,Элементов: {0}
+{0} order,Заказов: {0}
+{0} voucher,Документов: {0}
+{0} vouchers,Документов: {0}
+{0} {1} has unsubscribed from emails,{0} {1}: отписка от писем

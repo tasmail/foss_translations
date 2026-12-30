@@ -20,11 +20,11 @@ jobs:
       - run: ruff check .
       - run: ruff format --check .
       # The branches the v16 tags are cut from: a text that upstream starts to translate turns the check red.
-      - name: The Ukrainian and German catalogues of Frappe 16 and ERPNext 16
+      - name: The Ukrainian, German and Russian catalogues of Frappe 16 and ERPNext 16
         run: |
           mkdir -p "$RUNNER_TEMP/upstream"
           for app in frappe erpnext; do
-            for lang in uk de; do
+            for lang in uk de ru; do
               curl -fsSL -o "$RUNNER_TEMP/upstream/$app.$lang.po" "https://raw.githubusercontent.com/frappe/$app/version-16/$app/locale/$lang.po"
             done
           done
