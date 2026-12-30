@@ -1,5 +1,7 @@
 A client I'm consulting for,"Ein Kunde, den ich berate"
 A company I work for,"Ein Unternehmen, für das ich arbeite"
+A/C Payee,Nur zur Verrechnung
+Address Details,Adressdetails
 Against Bill,Zu Rechnung
 As on {0},Stand: {0}
 "As per our books of account, the balance in your account as on {0} is {1} {2} ({3}).",Nach unseren Büchern beträgt der Saldo Ihres Kontos zum {0} {1} {2} ({3}).
@@ -8,28 +10,46 @@ Balance Confirmation,Saldenbestätigung
 Balance due from you as on {0},Von Ihnen zu zahlender Saldo zum {0}
 Balance payable to you as on {0},An Sie zu zahlender Saldo zum {0}
 Bank Book,Bankbuch
+Basic Rate,Grundpreis
 Bill,Rechnung
 Bill Amount,Rechnungsbetrag
+Bill From,Rechnungssteller
 Bill To,Rechnungsempfänger
 Bill-wise Pending,Offene Posten nach Rechnung
 Billed To,Rechnungsempfänger
 By,Von
 Cash Book,Kassenbuch
+changed from {0} to {1},geändert von {0} auf {1}
+Click {0} to download the file.,"Klicken Sie {0}, um die Datei herunterzuladen."
+Commented by,Kommentiert von
 Company,Unternehmen
 Construction / Real Estate,Bau / Immobilien
+Contact's Name,Name des Kontakts
+Customer's Name,Name des Kunden
 Customer's PO No,Bestellnummer des Kunden
+Date Updated,Aktualisiert am
 "Dear Sir/Madam,","Sehr geehrte Damen und Herren,"
 Deliver By,Liefern bis
+Driver's Name,Name des/der Fahrer/-in
+Driver's Number,Telefonnummer des/der Fahrer/-in
 Due On,Fällig am
 E-commerce,E-Commerce
 Excel / Spreadsheets,Excel / Tabellenkalkulation
+Expected Date End,Voraussichtliches Enddatum
 Food & Beverage,Lebensmittel und Getränke
 Healthcare,Gesundheitswesen
+"Hello {0},<br>PFA your Statement Of Accounts from {1} to {2}.","Hallo {0},<br>anbei erhalten Sie Ihren Kontoauszug vom {1} bis zum {2}."
+"Hello {0},<br>PFA your Statement Of Accounts until {1}.","Hallo {0},<br>anbei erhalten Sie Ihren Kontoauszug bis zum {1}."
+here,hier
 Invalid Print Format,Ungültiges Druckformat
 Invoice No.,Rechnungsnummer
 Invoice Total,Rechnungssumme
 Journal,Buchungssatz
+Mobile no,Mobilfunknummer
 My own business,Mein eigenes Unternehmen
+Narration,Buchungstext
+Net Payable,Zahlbetrag
+New Fiscal Year {0} - Review Required,Neues Geschäftsjahr {0}: Bitte Einstellungen prüfen
 Nil,Keine
 No pending balance to confirm,Kein offener Saldo zu bestätigen
 No pending bills,Keine offenen Rechnungen
@@ -40,19 +60,29 @@ No transactions in this period,Keine Transaktionen in diesem Zeitraum
 No vouchers in this period,Keine Belege in diesem Zeitraum
 Not Due,Nicht fällig
 Nothing yet - starting fresh,Noch nichts - ich fange neu an
+Number of drafts,Anzahl der Entwürfe
+Number of Updates,Anzahl der Aktualisierungen
+Order Number,Auftragsnummer
+Order Total,Auftragssumme
 Original Invoice,Ursprüngliche Rechnung
 Our books show {0} ________________ Dr / Cr.,Nach unseren Büchern: {0} ________________ Soll / Haben.
 Payment Advice,Zahlungsavis
 PDC (Draft),Vordatierter Scheck (Entwurf)
 Pending bills as on {0},Offene Rechnungen zum {0}
 Pending Value,Ausstehender Wert
+Percent Progress,Fortschritt in %
 Pick one party or one account in the report filters to print a ledger statement with running balance.,"Wählen Sie in den Berichtsfiltern eine Partei oder ein Konto aus, um einen Kontoauszug mit laufendem Saldo zu drucken."
 "Please confirm this balance by {0}. If it does not agree with your books, please send us your statement of account for the period so that we can reconcile the difference.","Bitte bestätigen Sie diesen Saldo bis zum {0}. Falls er nicht mit Ihren Büchern übereinstimmt, senden Sie uns bitte Ihren Kontoauszug für den Zeitraum, damit wir die Differenz klären können."
 "Please resolve the errors in the Error Log, then book the failed invoices with a new Process Deferred Accounting. Failed run: {0}",Bitte beheben Sie die Fehler im Fehlerprotokoll und buchen Sie die fehlgeschlagenen Rechnungen mit einem neuen Beleg „Rechnungsabgrenzung verarbeiten“. Fehlgeschlagener Lauf: {0}
+Please take necessary action,Bitte ergreifen Sie die erforderlichen Maßnahmen
+Prepared By,Erstellt von
 PROFORMA INVOICE,PROFORMARECHNUNG
+Project ID,Projekt-ID
 Purchase Orders Outstanding,Offene Bestellungen
 Rack,Regal
 Receipt No,Belegnummer
+Received Payment as Above,Oben genannte Zahlung erhalten
+Received Qty.,Erhaltene Menge
 Reference / Cheque Date,Scheck-/ Referenzdatum
 Reference / Cheque No.,Scheck-/ Referenznummer
 "Replies to this email do not reach {0}. To reply, open the document.","Antworten auf diese E-Mail erreichen {0} nicht. Öffnen Sie das Dokument, um zu antworten."
@@ -60,16 +90,20 @@ Report {0} failed to generate.,Der Bericht {0} konnte nicht erstellt werden.
 Report {0} is ready.,Der Bericht {0} ist fertig.
 Retail,Einzelhandel
 Return Invoice,Retourenrechnung
+Row Added to Table Field,Zeile zum Tabellenfeld hinzugefügt
 Sales Orders Outstanding,Offene Aufträge
 Services / Consulting,Dienstleistungen / Beratung
 "Signature, name and stamp","Unterschrift, Name und Stempel"
+SL,Pos
 SR.No,Seriennummer
 Standard with Numbers,Standard mit Kontonummern
 Statement of Account,Kontoauszug
+Statement Of Accounts for {0},Kontoauszug für {0}
 Step {0} of {1},Schritt {0} von {1}
 Sub Total,Zwischensumme
 Subject: Confirmation of balance as on {0},Betreff: Saldenbestätigung zum {0}
 Supplier Invoice No.,Lieferantenrechnungsnr.
+Tax and Charges,Steuern und Gebühren
 Taxable Value,Steuerpflichtiger Wert
 Technology / Software,Technologie / Software
 "Thank you, please visit again.","Vielen Dank, besuchen Sie uns bald wieder."
@@ -77,19 +111,26 @@ The list of pending bills is given below.,Die offenen Rechnungen sind unten aufg
 This amount is in full / part settlement of the listed bills,Dieser Betrag dient dem vollständigen / teilweisen Ausgleich der aufgeführten Rechnungen
 This amount is payable by us to you.,Diesen Betrag schulden wir Ihnen.
 This amount is receivable by us from you.,Diesen Betrag schulden Sie uns.
+Time Updated,Uhrzeit der Aktualisierung
+Total (credit),Summe (Haben)
+Total (debit),Summe (Soll)
 Total Excl. Tax,Summe ohne Steuern
+Update Reminder,Erinnerung an Aktualisierung
 Voucher Date,Belegdatum
 Voucher No.,Belegnr.
 Warehouse Stock Summary,Lagerbestandsübersicht
 We confirm the above balance.,Wir bestätigen den oben genannten Saldo.
 Wholesale / Distribution,Großhandel / Vertrieb
 Your confirmation,Ihre Bestätigung
+Your CSV file is ready for download,Ihre CSV-Datei steht zum Herunterladen bereit
 Your password was changed by {0},Ihr Passwort wurde von {0} geändert
 {0} and above,{0} und mehr
 {0} bill,{0} Rechnung
 {0} Error: {1},{0} Fehler: {1}
+{0} has been received,{0} ist eingegangen
 {0} invoice,{0} Rechnung
 {0} item,{0} Element
 {0} order,{0} Bestellung
+{0} Summary,Zusammenfassung {0}
 {0} voucher,{0} Beleg
 {0} vouchers,{0} Belege
