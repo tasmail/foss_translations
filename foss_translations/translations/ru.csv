@@ -1,4 +1,6 @@
 "A transaction for customer {0} is blocked by its credit limit. Current outstanding: {1}, credit limit: {2}","Операция для клиента {0} заблокирована из-за кредитного лимита. Текущая задолженность: {1}, кредитный лимит: {2}"
+A/C Payee,Получатель
+Address Details,Детали адреса
 Against Bill,По счету
 As on {0},По состоянию на {0}
 "As per our books of account, the balance in your account as on {0} is {1} {2} ({3}).",По данным нашего учета сальдо по вашему счету на {0} составляет {1} {2} ({3}).
@@ -7,27 +9,40 @@ Balance Confirmation,Подтверждение сальдо
 Balance due from you as on {0},Ваша задолженность перед нами на {0}
 Balance payable to you as on {0},Наша задолженность перед вами на {0}
 Bank Book,Банковская книга
+Basic Rate,Базовая цена
 Bill,Счет
 Bill Amount,Сумма счета
+Bill From,Продавец
 Bill To,Плательщик
 Bill-wise Pending,Неоплаченные счета
 Billed To,Плательщик
 By,От
 Cash Book,Кассовая книга
+changed from {0} to {1},изменено с {0} на {1}
 Click below to login.,"Нажмите ниже, чтобы войти."
 Click below to reset your password.,"Нажмите ниже, чтобы сбросить пароль."
+Click {0} to download the file.,"Нажмите {0}, чтобы скачать файл."
+Commented by,Комментарий от
 Company,Организация
 Complete registration,Завершить регистрацию
 Computer-generated document · Printed on {0},Документ сформирован автоматически · Напечатано {0}
+Contact's Name,Контактное лицо
 Contra,Внутренняя проводка
+Customer's Name,Имя клиента
 Customer's PO No,Номер заказа клиента
+Date Updated,Дата обновления
 Day Book,Журнал операций за день
 days,дн.
 "Dear Sir/Madam,",Уважаемые дамы и господа!
 Deliver By,Поставить до
 Depot,Депо
+Driver's Name,Имя водителя
+Driver's Number,Телефон водителя
 Due On,Оплатить до
 Enter this code to complete your login.,"Введите этот код, чтобы завершить вход."
+Expected Date End,Ожидаемая дата завершения
+"Hello {0},<br>PFA your Statement Of Accounts from {1} to {2}.","Здравствуйте, {0}!<br>Во вложении выписка по вашему счету за период с {1} по {2}."
+"Hello {0},<br>PFA your Statement Of Accounts until {1}.","Здравствуйте, {0}!<br>Во вложении выписка по вашему счету на {1}."
 "Hi {0}, an account has been created for you at {1}. Before you can log in, you'll need to set your password.","Здравствуйте, {0}! Для вас создана учетная запись на {1}. Чтобы войти, сначала задайте пароль."
 If this was you:,Если это были вы:
 If this wasn't you:,Если это были не вы:
@@ -43,6 +58,10 @@ IP address:,IP-адрес:
 It expires in 1 minute.,Срок его действия истекает через 1 минуту.
 It expires in {0} minutes.,Срок его действия истекает через {0} мин.
 Journal,Запись в журнале
+Mobile no,Номер мобильного телефона
+Narration,Описание операции
+Net Payable,К оплате
+New Fiscal Year {0} - Review Required,Новый финансовый год {0}: проверьте настройки
 New login to the Administrator account,Новый вход в учетную запись администратора
 Nil,Нет
 No invoices in this period,За этот период нет счетов-фактур
@@ -54,20 +73,30 @@ No stock in hand,Нет запасов на складе
 No transactions in this period,За этот период нет операций
 No vouchers in this period,За этот период нет документов
 Not Due,Не просрочено
+Number of drafts,Количество черновиков
+Number of Updates,Количество обновлений
 Or copy and paste:,Или скопируйте и вставьте:
+Order Number,Номер заказа
+Order Total,Сумма заказа
 Original Invoice,Исходный счет
 Our books show {0} ________________ Dr / Cr.,По данным нашего учета: {0} ________________ Дт / Кт.
 Payment Advice,Уведомление об оплате
 PDC (Draft),Чек с будущей датой (черновик)
 Pending bills as on {0},Неоплаченные счета на {0}
 Pending Value,Стоимость остатка
+Percent Progress,"Прогресс, %"
 Pick one party or one account in the report filters to print a ledger statement with running balance.,"Чтобы напечатать выписку с текущим сальдо, выберите в фильтрах отчета одного контрагента или один счет."
 "Please confirm this balance by {0}. If it does not agree with your books, please send us your statement of account for the period so that we can reconcile the difference.","Просим подтвердить это сальдо до {0}. Если оно не совпадает с вашим учетом, пришлите нам вашу выписку по счету за этот период, чтобы мы могли сверить расхождения."
 "Please resolve the errors in the Error Log, then book the failed invoices with a new Process Deferred Accounting. Failed run: {0}","Устраните ошибки из журнала ошибок, затем проведите неудавшиеся счета новым документом «Обработка отложенного учета». Неудачный запуск: {0}"
+Please take necessary action,Примите необходимые меры
+Prepared By,Подготовил(а)
 PROFORMA INVOICE,СЧЁТ-ПРОФОРМА
+Project ID,Код проекта
 Purchase Orders Outstanding,Невыполненные заказы на покупку
 Rack,Стеллаж
 Receipt No,Номер чека
+Received Payment as Above,Указанная выше оплата получена
+Received Qty.,Поступившее кол-во
 Reference / Cheque Date,Дата чека / документа
 Reference / Cheque No.,Номер чека / документа
 "Replies to this email do not reach {0}. To reply, open the document.","{0} не получит ответы на это письмо. Чтобы ответить, откройте документ."
@@ -75,15 +104,19 @@ Report {0} failed to generate.,Не удалось сформировать от
 Report {0} is ready.,Отчет {0} готов.
 Reset password,Сбросить пароль
 Return Invoice,Счет на возврат
+Row Added to Table Field,Добавлена строка в поле таблицы
 Sales Orders Outstanding,Невыполненные заказы на продажу
 Set up your authenticator app,Настройте приложение для аутентификации
 "Signature, name and stamp","Подпись, ФИО и печать"
+SL,№
 SR.No,Серийный номер
 Statement of Account,Выписка по счету
+Statement Of Accounts for {0},Выписка по счету для {0}
 Sub Total,Промежуточный итог
 Subject: Confirmation of balance as on {0},Тема: подтверждение сальдо на {0}
 Supplier Invoice No.,Номер счета поставщика
 Supplier Scorecard standing of {0}: {1},Рейтинг поставщика {0} в оценочной карте: {1}
+Tax and Charges,Налоги и сборы
 Taxable Value,Налогооблагаемая стоимость
 "Thank you, please visit again.","Спасибо, приходите к нам снова."
 The Administrator account may be compromised. Change the Administrator password immediately.,Учетная запись администратора могла быть скомпрометирована. Немедленно смените пароль администратора.
@@ -98,15 +131,20 @@ This amount is receivable by us from you.,Эту сумму вы должны н
 This invitation expires in 1 day.,Срок действия этого приглашения истекает через 1 день.
 This invitation expires in {0} days.,Срок действия этого приглашения истекает через {0} дн.
 This invitation has expired,Срок действия этого приглашения истек
+Time Updated,Время обновления
+Total (credit),Итого (кредит)
+Total (debit),Итого (дебет)
 Total Excl. Tax,Итого без налога
 Typst block — content appears in the PDF,Блок Typst — содержимое появится в PDF
 Unsubscribe from this campaign,Отписаться от этой кампании
+Update Reminder,Напоминание об обновлении
 Voucher Date,Дата документа
 Voucher No.,Номер документа
 Warehouse Stock Summary,Сводка запасов по складам
 We confirm the above balance.,Подтверждаем указанное выше сальдо.
 You're invited to join {0},Вас приглашают присоединиться к {0}
 Your confirmation,Ваше подтверждение
+Your CSV file is ready for download,Ваш файл CSV готов к скачиванию
 Your invitation has been cancelled,Ваше приглашение отменено
 Your invitation to join {0} is no longer valid. Ask your team to send a new invitation if you'd still like to join.,"Ваше приглашение присоединиться к {0} больше не действует. Если вы все еще хотите присоединиться, попросите коллег отправить новое приглашение."
 "Your invitation to join {0} was cancelled by the site administrator. If this was a mistake, reach out to your team to request a new invitation.","Администратор сайта отменил ваше приглашение присоединиться к {0}. Если это ошибка, попросите у коллег новое приглашение."
@@ -116,11 +154,13 @@ Your verification code,Ваш код подтверждения
 {0} bill,Счетов: {0}
 {0} bills,Счетов: {0}
 {0} Error: {1},{0} Ошибка: {1}
+{0} has been received,Получено: {0}
 {0} has invited you to join {1}.,{0} приглашает вас присоединиться к {1}.
 {0} invoice,Счетов-фактур: {0}
 {0} item,Элементов: {0}
 {0} items,Элементов: {0}
 {0} order,Заказов: {0}
+{0} Summary,{0}: итоги
 {0} voucher,Документов: {0}
 {0} vouchers,Документов: {0}
 {0} {1} has unsubscribed from emails,{0} {1}: отписка от писем
