@@ -3,7 +3,7 @@
 A client I'm consulting for,"Клієнт, якого я консультую"
 A company I work for,"Компанія, у якій я працюю"
 "A transaction for customer {0} is blocked by its credit limit. Current outstanding: {1}, credit limit: {2}","Операцію для клієнта {0} заблоковано через кредитний ліміт. Поточна заборгованість: {1}, кредитний ліміт: {2}"
-A/C Payee,Отримувач
+A/C Payee,Тільки на рахунок отримувача
 Accounts Payable Ageing,Старіння кредиторської заборгованості
 Accounts Receivable Ageing,Старіння дебіторської заборгованості
 "Accounts, Invoices, Taxation, and more.","Облік, рахунки, оподаткування та інше."

@@ -1,5 +1,5 @@
 "A transaction for customer {0} is blocked by its credit limit. Current outstanding: {1}, credit limit: {2}","Операция для клиента {0} заблокирована из-за кредитного лимита. Текущая задолженность: {1}, кредитный лимит: {2}"
-A/C Payee,Получатель
+A/C Payee,Только на счет получателя
 Address Details,Детали адреса
 Against Bill,По счету
 As on {0},По состоянию на {0}
