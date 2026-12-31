@@ -75,7 +75,9 @@ def test_the_rows_only_fill_the_gaps_of_the_standard_catalogues(lang):
 	assert len(keys) == len(set(keys))
 	standard = standard_keys(lang)
 	assert len(standard) > 5000
-	assert sorted(set(keys) & standard - EXCEPTIONS[lang]) == []
+	# Frappe looks for `source:context` before the plain source, so a row with a context replaces the plain one too.
+	overridden = {key(row) for row in rows if key(row) in standard or row[0] in standard}
+	assert sorted(overridden - EXCEPTIONS[lang]) == []
 	# An exception that upstream no longer has is an ordinary row.
 	assert EXCEPTIONS[lang] <= set(keys) & standard
 
