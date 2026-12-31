@@ -20,7 +20,7 @@ jobs:
       - run: ruff check .
       - run: ruff format --check .
       # The branches the v16 tags are cut from: a text that upstream starts to translate turns the check red.
-      - name: The Ukrainian, German and Russian catalogues of Frappe 16 and ERPNext 16
+      - name: The Ukrainian, German and Russian catalogues of Frappe 16 and ERPNext 16, the texts of Frappe HR
         run: |
           mkdir -p "$RUNNER_TEMP/upstream"
           for app in frappe erpnext; do
@@ -28,6 +28,12 @@ jobs:
               curl -fsSL -o "$RUNNER_TEMP/upstream/$app.$lang.po" "https://raw.githubusercontent.com/frappe/$app/version-16/$app/locale/$lang.po"
             done
           done
+          hrms=https://raw.githubusercontent.com/frappe/hrms
+          curl -fsSL -o "$RUNNER_TEMP/upstream/hrms.pot" "$hrms/v16.62.0/hrms/locale/main.pot"
+          # Frappe HR has no Ukrainian catalogue yet: from the day it has one, our rows must not replace its texts.
+          uk="$RUNNER_TEMP/upstream/hrms.uk.po"
+          code=$(curl -sSL -o "$uk" -w '%{http_code}' "$hrms/version-16/hrms/locale/uk.po")
+          case "$code" in 200) ;; 404) rm "$uk" ;; *) echo "hrms uk.po: HTTP $code"; exit 1 ;; esac
       - run: pytest
         env:
           UPSTREAM_LOCALE: ${{ runner.temp }}/upstream

@@ -1,7 +1,7 @@
 # FOSS Translations
 
 Catalogues of Desk texts for Frappe 16 and ERPNext 16: `foss_translations/translations/uk.csv` (Ukrainian),
-`de.csv` (German) and `ru.csv` (Russian).
+`de.csv` (German) and `ru.csv` (Russian). The Ukrainian one also has the payroll and leave screens of Frappe HR 16.
 No doctype, no hook, no patch.
 
 Frappe merges the catalogues of the apps installed on a site in install order, so this app, installed last,
@@ -25,9 +25,20 @@ mkdir -p /tmp/upstream
 for app in frappe erpnext; do for lang in uk de ru; do
   curl -fsSL -o /tmp/upstream/$app.$lang.po https://raw.githubusercontent.com/frappe/$app/version-16/$app/locale/$lang.po
 done; done
+curl -fsSL -o /tmp/upstream/hrms.pot https://raw.githubusercontent.com/frappe/hrms/v16.62.0/hrms/locale/main.pot
 pip install babel pytest
 UPSTREAM_LOCALE=/tmp/upstream pytest
 ```
+
+## Frappe HR
+
+Frappe HR has no Ukrainian catalogue. `uk.csv` has the texts of the screens that a payroll accountant uses (payroll, its
+reports, leave, the workspaces); the test takes them from the `main.pot` of the tag that CI names and fails on a text
+without a row. Attendance, recruitment, expenses and appraisals stay in English. When Frappe HR gets a Ukrainian
+catalogue, CI turns red and our rows for its texts are dropped.
+
+A short word that another app translates in its own sense (`Base` of a VAT form, `Branch` of Nova Poshta) gets a third
+column, the context: for a label it is the name of the DocType, and the row works there only.
 
 ## License
 

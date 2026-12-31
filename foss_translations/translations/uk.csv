@@ -1,63 +1,205 @@
+"""From Date"" can not be greater than or equal to ""To Date""",«Від дати» має бути раніше за «До дати»
+) for {0},) для {0}
 1 filter applied,Застосовано 1 фільтр
+<b>Base</b> amount has not been set for the following employee(s): {0},Не вказано <b>оклад</b> для таких працівників: {0}
+<b>Example:</b> SAL-{first_name}-{date_of_birth.year} <br>This will generate a password like SAL-Jane-1972,<b>Приклад:</b> SAL-{first_name}-{date_of_birth.year} <br>Буде створено пароль на зразок SAL-Jane-1972
+<b>Total Leaves Allocated</b> are more than the number of days in the allocation period,"<b>Усього нараховано днів</b> більше, ніж днів у періоді нарахування"
+"<span class=""h4""><b>Transactions &amp; Reports</b></span>","<span class=""h4""><b>Операції та звіти</b></span>"
 <strong>Total qty</strong> of the rows (<strong>{0}</strong>) does not match the <strong>Item Qty</strong> (<strong>{1}</strong>). Qty of the item will be changed to <strong>{0}</strong>. Are you sure want to proceed?,<strong>Загальна кількість</strong> у рядках (<strong>{0}</strong>) не збігається з <strong>кількістю номенклатури</strong> (<strong>{1}</strong>). Кількість номенклатури буде змінено на <strong>{0}</strong>. Продовжити?
+"A bonus, arrear or deduction for one payroll period. See [Additional Salary](https://docs.frappe.io/hr/additional-salary).","Премія, доплата або утримання за один розрахунковий період. Див. [Додаткове нарахування](https://docs.frappe.io/hr/additional-salary)."
 A client I'm consulting for,"Клієнт, якого я консультую"
 A company I work for,"Компанія, у якій я працюю"
+"A kind of leave, such as casual or sick, and its rules. See [Leave Type](https://docs.frappe.io/hr/leave-type).","Вид відпустки, наприклад щорічна або лікарняний, і її правила. Див. [Тип відпустки](https://docs.frappe.io/hr/leave-type)."
 "A transaction for customer {0} is blocked by its credit limit. Current outstanding: {1}, credit limit: {2}","Операцію для клієнта {0} заблоковано через кредитний ліміт. Поточна заборгованість: {1}, кредитний ліміт: {2}"
+A {0} exists between {1} and {2} (,{0} уже існує за період з {1} по {2} (
 A/C Payee,Тільки на рахунок отримувача
+Absent,Відсутній
+Absent Days,Дні відсутності
+"Account type should be set {0} for payroll payable account {1}, please set and try again",Для рахунку розрахунків із працівниками {1} потрібен тип рахунку {0}. Задайте його й спробуйте ще раз
+Accounting & Payment,Облік і виплата
+Accounting Reports,Бухгалтерські звіти
+Accounts not set for Salary Component {0},Не задано рахунки для компонента зарплати {0}
 Accounts Payable Ageing,Старіння кредиторської заборгованості
 Accounts Receivable Ageing,Старіння дебіторської заборгованості
 "Accounts, Invoices, Taxation, and more.","Облік, рахунки, оподаткування та інше."
+Accrual Component,Компонент із накопиченням
+Accrual Component can only be set for Earning Salary Components.,Накопичення можна ввімкнути лише для компонентів-нарахувань.
+Accrual Component can only be set for Flexible Benefit Salary Components with accrual payout methods.,"Накопичення можна ввімкнути лише для компонентів гнучких виплат зі способом виплати, що передбачає накопичення."
+Accrual Component must be set for Flexible Benefit Salary Components with accrual payout methods.,"Для компонентів гнучких виплат зі способом виплати, що передбачає накопичення, потрібно ввімкнути накопичення."
+Accrual Journal Entry for salaries from {0} to {1},Запис журналу з нарахування зарплати за період з {0} по {1}
+Accrue and payout at end of payroll period,Накопичувати й виплатити наприкінці розрахункового періоду
+"Accrue per cycle, pay only on claim","Накопичувати щоразу, виплачувати лише за заявою"
+Accrued Benefits,Накопичені виплати
+Actual balances aren't available because the leave application spans over different leave allocations. You can still apply for leaves which would be compensated during the next allocation.,"Фактичний залишок показати не можна: заява охоплює кілька періодів нарахування відпусток. Подати заяву все одно можна, дні буде враховано в наступному нарахуванні."
+Add a leave type,Додайте тип відпустки
+Add a salary component,Додайте компонент зарплати
 Add an Existing Asset,Додати наявний актив
 Add Section with Tabs,Додати розділ із вкладками
+Add unused leaves from previous allocations,Додати невикористані дні з попередніх нарахувань
 Add-ons,Доповнення
+Added tax components from the Salary Component master as the salary structure didn't have any tax component.,"Додано податкові компоненти з довідника компонентів зарплати, бо в структурі зарплати їх не було."
+Additional Amount,Додаткова сума
 Additional Discount per Stock Unit,Додаткова знижка на одиницю обліку
+Additional Salary,Додаткове нарахування
+Additional Salary ,Додаткове нарахування
+Additional Salary for referral bonus can only be created against Employee Referral with status {0},Додаткове нарахування премії за рекомендацію можна створити лише для рекомендації зі статусом {0}
+Additional Salary for this salary component with {0} enabled already exists for this date,Додаткове нарахування з цим компонентом і ввімкненим параметром {0} на цю дату вже існує
+Additional Salary: {0} already exist for Salary Component: {1} for period {2} and {3},Додаткове нарахування {0} з компонентом {1} за період з {2} по {3} уже існує
 Address Details,Деталі адреси
+Adjust Allocation,Змінити нарахування
+Adjustment Created Successfully,Коригування створено
 Advanced Display Content,Додатковий вміст для відображення
+Advanced Filters,Розширені фільтри
 After payment completion redirect user to selected page.,Після завершення оплати перенаправити користувача на вибрану сторінку.
 Against Bill,За рахунком
 Alerts and Notifications,Оповіщення та сповіщення
+Allocate Leave,Нарахувати відпустку
+Allocate on Day,День нарахування
+Allocated Leaves,Нараховані дні відпустки
+Allocated Via,Спосіб нарахування
+Allocation Date,Дата нарахування
+Allocation Expired!,Термін дії нарахування минув!
+Allocation was skipped due to exceeding annual allocation set in leave policy,Нарахування пропущено: перевищено річну кількість днів за правилами відпусток
+Allocation was skipped due to maximum leave allocation limit set in leave type. Please increase the limit and retry failed allocation.,Нарахування пропущено: перевищено найбільшу кількість днів для типу відпустки. Збільште обмеження й повторіть нарахування.
+Allow claim for full benefit amount,Дозволити заяву на всю суму виплати
+Allow Encashment,Дозволити грошову компенсацію
 Allow items not in stock to be added to cart,"Дозволити додавати в кошик номенклатуру, якої немає на складі"
+Allow Leave Application After (Calendar Days),Дозволити заяву після (календарних днів)
+Allow Negative Balance,Дозволити від’ємний залишок
 Allow Non Website Items in Cart Quotation,"Дозволити в кошику-пропозиції номенклатуру, якої немає на сайті"
+Allow Over Allocation,Дозволити нарахування понад тривалість періоду
+Allows allocating more leaves than the number of days in the allocation period.,"Дозволяє нарахувати більше днів відпустки, ніж є днів у періоді нарахування."
+Amount Based on Formula,Сума за формулою
+Amount based on formula,Сума за формулою
+Amount Exceeds Available Balance,Сума перевищує доступний залишок
+Amount should not be less than zero,Сума не може бути меншою за нуль
+"An earning or deduction on the salary slip, such as Basic or Provident Fund. See [Salary Component](https://docs.frappe.io/hr/salary-component).","Нарахування або утримання в розрахунковому листку, наприклад оклад або ПДФО. Див. [Компонент зарплати](https://docs.frappe.io/hr/salary-component)."
+An employee's request for time off. Their leave approver approves and submits it. See [Leave Application](https://docs.frappe.io/hr/leave-application).,Прохання працівника про відпустку. Відповідальний за погодження схвалює та проводить його. Див. [Заява на відпустку](https://docs.frappe.io/hr/leave-application).
+Annual Allocation Exceeded,Перевищено річну кількість днів
+Annual CTC,Річні витрати на працівника (CTC)
+Annual Gross Earning,Нараховано за рік
+Annual Taxable Amount,"Річна сума, що оподатковується"
+Application,Заяви
+Application period cannot be across two allocation records,Період заяви не може охоплювати два записи нарахування
+Application period cannot be outside leave allocation period,Період заяви має бути в межах періоду нарахування відпустки
+Apply / Approve Leaves,Подання та погодження заяв на відпустку
+Apply for Leave,Подати заяву на відпустку
+Apprentice,Учень
+Approval,Погодження
+Approve a leave request,Погодьте заяву на відпустку
+Approved,Схвалено
+Approvers,Відповідальні за погодження
+Apr,Квіт
+Are you sure you want to email the selected salary slips?,Надіслати вибрані розрахункові листки електронною поштою?
+Are you sure you want to expire this allocation?,Завершити дію цього нарахування?
+Arrear Component,Компонент перерахунку
+Arrear Component cannot be set for Salary Components based on taxable salary.,"Компонент, що залежить від оподатковуваної зарплати, не може бути компонентом перерахунку."
 As on {0},Станом на {0}
 "As per our books of account, the balance in your account as on {0} is {1} {2} ({3}).",За даними нашого обліку сальдо за вашим рахунком станом на {0} становить {1} {2} ({3}).
 "Assets, Depreciations, Repairs, and more.","Активи, амортизація, ремонти та інше."
 Assign,Призначити
+Assign it to an employee,Призначте її працівнику
+Assign Salary Structure,Призначити структуру зарплати
+Assign Salary Structure to {0} employee(s)?,Призначити структуру зарплати працівникам ({0})?
+Assign Structure,Призначити структуру
+Assigning Salary Structure,Призначення структури зарплати
+Assigning Structure...,Призначення структури...
+Assigning Structures...,Призначення структур...
+Assignment Date: ,Дата призначення:
+Assignment start date cannot be outside holiday list dates,Дата початку призначення має бути в межах дат календаря святкових днів
+Assignment Starts From,Діє з
+Attendance,Облік явки
+Attendance for employee {0} is already marked for the following dates: {1},Явку працівника {0} уже відмічено на такі дати: {1}
+Attendance Request,Заява на зміну явки
+Aug,Серп
 Authorised Signatory,Уповноважений підписант
+Automatic Leave Allocation has failed for the following Earned Leaves: {0}. Please check {1} for more details.,Не вдалося автоматично нарахувати дні накопичуваних відпусток: {0}. Докладніше: {1}.
+Available Leave(s),Доступно днів відпустки
+Available Leaves,Доступні дні відпустки
+Backdated Leave Application is restricted. Please set the {} in {},Заяви на відпустку минулою датою обмежено. Задайте {} у {}
 Balance Confirmation,Підтвердження сальдо
 Balance due from you as on {0},Ваша заборгованість перед нами станом на {0}
 Balance payable to you as on {0},Наша заборгованість перед вами станом на {0}
 Bank Book,Банківська книга
+Bank Remittance,Перерахування зарплати через банк
+Base,Оклад,Salary Structure Assignment
+"Base, Variable & Leave Encashment","Оклад, змінна частина й компенсація відпустки"
 Basic Rate,Базова ціна
 Basis for tax calculation,База для розрахунку податку
+Benefit,Виплати
+Benefit Amount,Сума виплати
+Benefit amount {0} for Salary Component {1} should not be greater than maximum benefit amount {2} set in {3},"Сума виплати {0} для компонента зарплати {1} не може перевищувати найбільшу суму {2}, задану в {3}"
 Bill,Рахунок
 Bill Amount,Сума рахунку
 Bill From,Продавець
 Bill To,Платник
 Bill-wise Pending,Неоплачені рахунки
 Billed To,Платник
+Bimonthly,Двічі на місяць
 BOM Stock Report,Звіт про залишки за специфікаціями
+Branch,Філія,Bulk Salary Structure Assignment
+Branch,Філія,Employee
+Branch,Філія,Payroll Entry
+Branch,Філія,Salary Slip
+Branch: {0},Філія: {0}
 Broken Links Report,Звіт про непрацюючі посилання
 Browse Apps,Каталог додатків
+Build a salary structure,Складіть структуру зарплати
+Bulk Assignments,Масове призначення
+Bulk Salary Structure Assignment,Масове призначення структури зарплати
+Bundle leave types into a policy,Об’єднайте типи відпусток у правила
 By,Від
+Calculate Payroll Working Days Based On,Рахувати робочі дні для зарплати за
+Calculated in days,Рахується в днях
+Cancellation Queued,Скасування поставлено в чергу
+Cannot allocate leaves outside the allocation period {0} - {1},Не можна нарахувати дні відпустки поза періодом {0} - {1}
+Cannot allocate more leaves due to maximum leave allocation limit of {0} in leave policy assignment,Не можна нарахувати більше днів: обмеження {0} у призначенні правил відпусток
+Cannot allocate more leaves due to maximum leaves allowed limit of {0} in {1} leave type.,Не можна нарахувати більше днів: обмеження {0} для типу відпустки {1}.
+Cannot create Salary Slip for Employee joining after Payroll Period,"Не можна створити розрахунковий листок працівнику, якого прийнято після розрахункового періоду"
+Cannot create Salary Slip for Employee who has left before Payroll Period,"Не можна створити розрахунковий листок працівнику, якого звільнено до початку розрахункового періоду"
+Cannot create Salary Slip: no active Salary Structure is assigned to employee {0}.,Не можна створити розрахунковий листок: працівнику {0} не призначено чинної структури зарплати.
+Cannot find active Leave Period,Не знайдено чинного періоду відпусток
 Cannot find {0} for Item {1},Не знайдено {0} для номенклатури {1}
+Cannot submit. Attendance is not marked for some employees.,Провести не можна: для деяких працівників не відмічено явку.
+Cannot update allocation for {0} after submission,Після проведення не можна змінити нарахування для {0}
+Carry Forward,Перенесення залишку
+Carry Forwarded Leaves,Перенесені дні
 Cash Book,Касова книга
+Casual Leave,Відпустка з особистих причин
 changed from {0} to {1},змінено з {0} на {1}
+Changing '{0}' to {1}.,Параметр «{0}» змінюється на {1}.
+Check Error Log {0} for more details.,Докладніше див. журнал помилок {0}.
+Check leave balances,Перевірте залишки відпусток
 Check Stock Ledger,Перевірити книгу обліку запасів
 Check Stock Projected Qty,Перевірити прогнозовану кількість запасів
+Check {0} for more details,Докладніше див. {0}
 Checkout Settings,Параметри оформлення замовлення
+Click {0} to change the configuration and then resave salary slip,"Натисніть {0}, щоб змінити налаштування, а потім збережіть розрахунковий листок ще раз"
 Click {0} to download the file.,"Натисніть {0}, щоб завантажити файл."
 Commented by,Коментар від
 Communication Channels,Канали зв’язку
 Company,Компанія
+Compensatory Leave Request,Заява на відгул
+Compensatory Off,Відгул
+Component,Компонент
+Component properties and references ,Властивості та посилання компонента
 Computer-generated document · Printed on {0},Документ сформовано автоматично · Надруковано {0}
+Condition & Formula,Умова та формула
+Condition and formula,Умова та формула
+Condition and Formula Help,Довідка щодо умов і формул
+Conditions and Formula variable and example,Змінні та приклади для умов і формул
 Configure Account Settings,Налаштувати параметри обліку
 Configure Buying Settings.,Налаштувати параметри купівлі.
+Consider Marked Attendance on Holidays,Враховувати відмічену явку у святкові дні
+Consider Unmarked Attendance As,Вважати невідмічену явку як
+Consolidate Leave Types,Об’єднати типи відпусток
 Construction / Real Estate,Будівництво / нерухомість
 Contact's Name,Контактна особа
 Contra,Контрзапис
 Copy From Item Group,Копіювати з групи номенклатури
 Cost Centers for Budgeting and Analysis,Центри витрат для бюджетування й аналізу
 Could not reach the server. Please try again.,Не вдалося зв’язатися із сервером. Спробуйте ще раз.
+Could not submit some Salary Slips: {},Не вдалося провести деякі розрахункові листки: {}
 Create a Customer,Створити клієнта
 Create a Finished Good,Створити готовий виріб
 Create a Fixed Asset Item,Створити номенклатуру основного засобу
@@ -67,36 +209,139 @@ Create a Sales Item,Створити номенклатуру для прода�
 Create a Sales Order,Створити замовлення покупця
 Create a Supplier,Створити постачальника
 Create a Warehouse,Створити склад
+Create Additional Salary,Створити додаткове нарахування
 Create an Asset,Створити актив
 Create an Asset Category,Створити категорію активів
 Create an Asset Item,Створити номенклатуру активу
 Create an Item,Створити номенклатуру
 Create and Send Quotation,Створити й надіслати комерційну пропозицію
+Create Assignments,Створити призначення
 Create first Purchase Order,Створити перше замовлення постачальнику
+Create Holiday List,Створити календар святкових днів
+Create Leave Policy,Створити правила відпусток
+Create Leave Type,Створити тип відпустки
+Create Overtime Slip For Eligible Employee(s),"Створювати листок надурочних годин для працівників, яким він потрібен"
+Create Overtime Slips,Створити листки надурочних годин
+Create Payroll Entry,Створити нарахування заробітної плати
 Create Raw Materials,Створити сировину
+Create Salary Component,Створити компонент зарплати
+Create Salary Slips,Створити розрахункові листки
+Create Salary Structure,Створити структуру зарплати
 Create Your First Purchase Invoice,Створити перший рахунок постачальника
 Create your first Quotation,Створити першу комерційну пропозицію
 Create Your First Sales Invoice,Створити перший рахунок покупцю
 Create your first Sales Order,Створити перше замовлення покупця
 Create your first {0},Створити перший запис: {0}
+Creates salary slips for everyone in a period and books the salary. See [Payroll Entry](https://docs.frappe.io/hr/payroll-entry).,Створює розрахункові листки всіх працівників за період і проводить зарплату. Див. [Нарахування заробітної плати](https://docs.frappe.io/hr/payroll-entry).
+Creating Payment Entries......,Створення платежів...
+Creating Salary Slips...,Створення розрахункових листків...
+Creation Failed,Не вдалося створити
+Creation of Salary Structure Assignments has been queued. It may take a few minutes.,Створення призначень структури зарплати поставлено в чергу. Це може тривати кілька хвилин.
+CTC,Витрати на працівника (CTC)
+CTC Missing for Employee,Для працівника не вказано витрати (CTC)
+Currency of selected Income Tax Slab should be {0} instead of {1},"Валюта вибраної шкали податку на доходи має бути {0}, а не {1}"
+Current Month Income Tax,ПДФО поточного місяця
+Current Payroll Period,Поточний розрахунковий період
 Customer's Name,Назва клієнта
 Customer's PO No,Номер замовлення клієнта
+Cycles,Цикли
+Daily Work Summary Group,Група щоденних звітів про роботу
+Daily Work Summary Replies,Відповіді на щоденні звіти про роботу
+Date Range Too Long,Задовгий період
 Date Updated,Дата оновлення
+Dates & Reason,Дати й причина
 Day Book,Журнал операцій за день
 days,днів
+Days for which Holidays are blocked for this department.,"Дні, на які для цього відділу заборонено відпустки."
 "Dear Sir/Madam,",Шановні пані та панове!
+Debit A/C Number,Рахунок дебету
+Dec,Груд
+Deduct Full Tax on Selected Payroll Date,Утримати весь податок на вибрану дату нарахування
+Deduct Tax For Unsubmitted Tax Exemption Proof,"Утримувати податок, якщо не подано підтвердження податкової пільги"
+Deduction,Утримання
+Deduction Reports,Звіти про утримання
+Deductions,Утримання
+Deductions before tax calculation,Вирахування до розрахунку податку
+Default Amount,Сума за замовчуванням
+Default Bank / Cash account will be automatically updated in Salary Journal Entry when this mode is selected.,"Якщо вибрано цей спосіб, рахунок банку або каси буде автоматично підставлено в запис журналу із зарплати."
+Default Payroll Payable Account,Рахунок розрахунків із працівниками за замовчуванням
+Default Shift,Зміна за замовчуванням
 Define Asset Category,Визначити категорію активів
 Deliver By,Доставити до
 Delivery Trends,Тенденції доставки
+Department Wise Salary(Last Month),Зарплата за відділами (минулий місяць)
+Department: {0},Відділ: {0}
+Depends On Payment Days,Залежить від оплачуваних днів
+Depends on Payment Days,Залежить від оплачуваних днів
 Depot,Депо
+Designation Wise Salary(Last Month),Зарплата за посадами (минулий місяць)
+Designation: {0},Посада: {0}
+"Disable {0} for the {1} component, to prevent the amount from being deducted twice, as its formula already uses a payment-days-based component.","Вимкніть {0} для компонента {1}, щоб суму не зменшено двічі: його формула вже містить компонент, який залежить від оплачуваних днів."
+Disable {0} or {1} to proceed.,"Щоб продовжити, вимкніть {0} або {1}."
 Display Additional Information,Показувати додаткову інформацію
 Display Images,Показувати зображення
 Display Information,Показувати інформацію
 Display Settings,Параметри відображення
+Do Not Include in Accounting Entries,Не включати в бухгалтерські проведення
+Do Not Include in Total,Не включати в підсумок
+Do not include in total,Не включати в підсумок
+Document Number,Номер документа
 Driver's Name,ПІБ водія
 Driver's Number,Телефон водія
 Due On,Сплатити до
+Duplicate Assignment,Повторне призначення
+Duplicate Overwritten Salary,Повторна заміна суми зарплати
+Duplicate Salary Withholding,Повторне призупинення виплати зарплати
 E-commerce,Електронна комерція
+Earned Leave,Накопичувана відпустка
+Earned Leave Frequency,Періодичність накопичення відпустки
+Earned Leave Schedule,Графік накопичення відпустки
+Earned Leaves,Накопичувані відпустки
+Earned Leaves are allocated as per the configured frequency via scheduler.,Дні накопичуваної відпустки нараховуються автоматично із заданою періодичністю.
+Earned Leaves are auto-allocated via scheduler based on the annual allocation set in the Leave Policy: {0},"Дні накопичуваної відпустки нараховуються автоматично за річною кількістю днів, указаною в правилах відпусток: {0}"
+Earned Leaves are leaves earned by an Employee after working with the company for a certain amount of time. Enabling this will allocate leaves on pro-rata basis by automatically updating Leave Allocation for leaves of this type at intervals set by 'Earned Leave Frequency.,"Накопичувана відпустка - це дні, які працівник заробляє, пропрацювавши в компанії певний час. Якщо ввімкнути, дні цього типу нараховуватимуться пропорційно, з періодичністю, заданою в полі «Періодичність накопичення відпустки»."
+Earning,Нарахування
+Earning Component,Компонент-нарахування
+Earning Salary Component is required for Employee Referral Bonus.,Для премії за рекомендацію потрібен компонент зарплати з типом «Нарахування».
+Earnings,Нарахування
+Earnings & Deductions,Нарахування та утримання
+Email Salary Slip to Employee,Надсилати розрахунковий листок працівнику електронною поштою
+Email Salary Slips,Надіслати розрахункові листки
+Emails salary slip to employee based on preferred email selected in Employee,"Надсилає розрахунковий листок на бажану адресу, вибрану в картці працівника"
+Employee A/C Number,Рахунок працівника
+Employee Advance Account,Рахунок авансів працівнику
+Employee Advance Summary,Зведення авансів працівникам
+Employee Advance {0} has {1} available for return. {2} has already been scheduled for deduction in {3}.,За авансом працівника {0} можна повернути {1}. Уже заплановано утримати {2} у {3}.
+Employee Analytics,Аналіз персоналу
+Employee Benefits,Виплати працівникам
+Employee Birthday,Дні народження працівників
+Employee Checkin,Відмітка про прихід або вихід
+Employee Company,Компанія працівника
+Employee Cost Center,Центр витрат працівника
+Employee CTC Break-up,Структура витрат на працівника
+Employee Details,Дані працівника
+Employee Exit,Звільнення працівника
+Employee Exits,Звільнення працівників
+Employee Grade,Розряд працівника
+Employee Incentive,Заохочення працівника
+Employee Info,Дані працівника
+Employee Information,Відомості про працівників
+Employee Leave Balance,Залишок відпусток працівників
+Employee Leave Balance Summary,Зведення залишків відпусток працівників
+Employee Referral {0} is not applicable for referral bonus.,Рекомендація {0} не дає права на премію.
+Employee Status,Статус працівника
+Employee {0} has already applied for {1} between {2} and {3} : {4},Працівник {0} уже подав заяву на {1} з {2} по {3}: {4}
+Employee {0} relieved on {1} must be set as 'Left',"Працівнику {0}, звільненому {1}, потрібно встановити статус «Звільнений» (Left)"
+Employees HTML,Список працівників
+Employees on leave this month,Працівники у відпустці цього місяця
+Employees on leave today,Працівники у відпустці сьогодні
+Employees Working on a Holiday,Робота у святкові та вихідні дні
+Employees working on a holiday,Робота у святкові та вихідні дні
+Employer Contribution,Внесок роботодавця
+Employer contribution accrual for salaries from {0} to {1},Нарахування внесків роботодавця на зарплату за період з {0} по {1}
+Employer Contributions,Внески роботодавця
+Employment,Зайнятість
+Employment Type,Вид зайнятості
 Enable Attribute Filters,Увімкнути фільтри за атрибутами
 Enable Checkout,Увімкнути оформлення замовлення
 Enable Field Filters (Categories),Увімкнути фільтри за полями (категорії)
@@ -106,40 +351,170 @@ Enable Reviews and Ratings,Увімкнути відгуки та рейтинг
 Enable Shopping Cart,Увімкнути кошик
 Enable Variant Selection,Увімкнути вибір варіантів
 Enable Wishlist,Увімкнути список бажань
+Encashment,Грошова компенсація
+Encrypt Salary Slips in Emails,Захищати паролем розрахункові листки в листах
+End date: {0},Дата закінчення: {0}
+Enter the number of leaves you want to allocate for the period.,"Укажіть кількість днів відпустки, яку потрібно нарахувати за період."
+Enter yearly benefit amounts,Укажіть річні суми виплат
 ERPNext Integrations,Інтеграції ERPNext
+Error in formula or condition,Помилка у формулі або умові
+Error in formula or condition: {0} in Income Tax Slab,Помилка у формулі або умові: {0} у шкалі податку на доходи
+Error while evaluating the {doctype} {doclink} at row {row_id}. <br><br> <b>Error:</b> {error} <br><br> <b>Hint:</b> {description},"Помилка під час обчислення: {doctype} {doclink}, рядок {row_id}. <br><br> <b>Помилка:</b> {error} <br><br> <b>Підказка:</b> {description}"
+Evaluation,Оцінювання
+"Every salary slip in a period, component by component.",Усі розрахункові листки за період із розбивкою за компонентами.
 Excel / Spreadsheets,Excel / електронні таблиці
+Exempted from Income Tax,Звільнено від ПДФО
+Exit Details,Дані про звільнення
 Expected Date End,Очікувана дата завершення
+Expense Approver,Відповідальний за погодження витрат
+Expire Allocation,Завершити дію нарахування
+Expire Carry Forwarded Leaves (Days),Строк дії перенесених днів (днів)
+Expire Leaves,Анулювати дні відпустки
+Expired Leave(s),Анульовані дні відпустки
+Expired Leaves,Анульовані дні відпустки
+Failed to create/submit {0} for employees:,Не вдалося створити або провести {0} для працівників:
+Failure Details,Відомості про помилку
+Failure of Automatic Allocation of Earned Leaves,Помилка автоматичного нарахування накопичуваних відпусток
+Feb,Лют
+Fetching Employees,Отримання списку працівників
+Fill the form and save it,Заповніть форму та збережіть її
+Filter Employees,Відібрати працівників
 Filters and Categories,Фільтри та категорії
 Finished Items,Готові вироби
+First Day,Перший день
+Fiscal Year {0} not found,Фінансовий рік {0} не знайдено
+Flexible Benefits,Гнучкі виплати
+Follow via Email,Повідомляти електронною поштою
 Food & Beverage,Продукти харчування та напої
+"For a day of leave taken, if you still pay (say) 50% of the daily salary, then enter 0.50 in this field.","Якщо за день відпустки ви виплачуєте, наприклад, 50 % денної зарплати, укажіть тут 0,50."
+Formula,Формула
+Formula/Amount,Формула або сума
+Fraction of Daily Salary for Half Day,Частка денної зарплати за половину дня
+Fraction of Daily Salary per Leave,Частка денної зарплати за день відпустки
+"Fraction of one day's salary that is paid for each day of this leave. For example, 0.60 pays 60% of the daily salary for a leave day, and the remaining 40% is deducted as Leave Without Pay. Enter 1 for fully paid and 0 for fully unpaid.","Частка денної зарплати, яка виплачується за кожен день цієї відпустки. Наприклад, 0,60 - виплачується 60 % денної зарплати, а решта 40 % вираховується як дні без збереження зарплати. 1 - оплачується повністю, 0 - не оплачується."
+From and to dates are mandatory for recurring type additional salaries.,Для регулярних додаткових нарахувань потрібно вказати дати «від» і «до».
+From date can not be less than employee's joining date,«Від дати» не може бути раніше за дату прийняття працівника
+From date can not be less than employee's joining date.,«Від дати» не може бути раніше за дату прийняття працівника.
+From Date {0} cannot be after employee's relieving Date {1},«Від дати» {0} не може бути пізніше за дату звільнення працівника {1}
+From Date {0} cannot be before employee's joining Date {1},«Від дати» {0} не може бути раніше за дату прийняття працівника {1}
+"From here, you can enable encashment for the balance leaves.",Тут можна дозволити грошову компенсацію невикористаних днів.
 From Opportunity,З можливості
 From Prospect,З потенційного клієнта
+From {0} to {1},З {0} по {1}
+Full-time,Повний робочий час
+Future dates not allowed,Майбутні дати не дозволено
+Future Income Tax,Майбутній ПДФО
+Get Employees,Отримати працівників
+Give an employee leave,Нарахуйте працівнику відпустку
+Grade,Розряд
+Gross Pay,Нараховано
+Gross Pay (Company Currency),Нараховано (у валюті компанії)
+Gross Year To Date,Нараховано з початку року
+Gross Year To Date(Company Currency),Нараховано з початку року (у валюті компанії)
 GSTIN,Податковий номер
 Guest Display Settings,Відображення для гостей
+Half Day,Половина дня
+Half Day Date,Дата половини дня
+Half Day Date should be between From Date and To Date,Дата половини дня має бути між «Від дати» і «До дати»
+Health Insurance,Медичне страхування
+Health Insurance No,Номер медичного страхування
+Health Insurance Provider,Страхова компанія
 Healthcare,Охорона здоров'я
 "Hello {0},<br>PFA your Statement Of Accounts from {1} to {2}.","Вітаємо, {0}!<br>У вкладенні виписка з вашого рахунку за період з {1} до {2}."
 "Hello {0},<br>PFA your Statement Of Accounts until {1}.","Вітаємо, {0}!<br>У вкладенні виписка з вашого рахунку станом на {1}."
 Hide Price for Guest,Приховувати ціну від гостей
 Hide Variants,Приховувати варіанти
+Holiday List Assignment,Призначення календаря святкових днів
+Holiday List Assignment for {0} already exists for date {1}: {2},Призначення календаря святкових днів для {0} на дату {1} уже існує: {2}
+Holiday List End,Кінець календаря святкових днів
+Holiday List Start,Початок календаря святкових днів
+Holidays in this month,Святкові та вихідні дні цього місяця
+Hour Rate (Company Currency),Ставка за годину (у валюті компанії)
+How many days of each leave type an employee gets in a year. See [Leave Policy](https://docs.frappe.io/hr/leave-policy).,Скільки днів кожного типу відпустки працівник отримує за рік. Див. [Правила відпусток](https://docs.frappe.io/hr/leave-policy).
 "How much money sits in your bank accounts, month by month.","Скільки грошей на ваших банківських рахунках, по місяцях."
+How much of each leave type every employee has left.,Скільки днів кожного типу відпустки залишилося в кожного працівника.
 How to Navigate in ERPNext,Як орієнтуватися в ERPNext
+HR & Payroll,Персонал і зарплата
+HR & Payroll Settings,Налаштування персоналу й зарплати
+HR Settings,Налаштування персоналу
+HR Setup,Налаштування кадрів
+"If checked, flexible benefits are considered only if benefit application exists","Якщо позначити, гнучкі виплати враховуються лише за наявності заяви на них"
+"If checked, hides and disables Rounded Total field in Salary Slips","Якщо позначити, поле заокругленого підсумку в розрахункових листках приховане й вимкнене"
+"If checked, overtime slip creation can be handled as part of payroll processing","Якщо позначити, листки надурочних годин можна створювати під час нарахування зарплати"
+"If checked, Payroll Payable will be booked against each employee","Якщо позначити, заборгованість із зарплати обліковується окремо за кожним працівником"
+"If checked, the full amount will be deducted from taxable income before calculating income tax without any declaration or proof submission.","Якщо позначити, уся сума вираховується з оподатковуваного доходу до розрахунку податку без заяв і підтверджень."
+"If enabled, deducts payment days for absent attendance on holidays. By default, holidays are considered as paid","Якщо ввімкнути, відсутність у святкові дні зменшує кількість оплачуваних днів. За замовчуванням святкові дні вважаються оплачуваними"
+"If enabled, the amount will be excluded from accounting entries during Journal Entry creation.","Якщо ввімкнути, сума не потрапляє в бухгалтерські проведення під час створення запису журналу."
+"If enabled, the component will be considered as a tax component and the amount will be auto-calculated as per the configured income tax slabs","Якщо ввімкнути, компонент вважається податковим, а сума розраховується автоматично за шкалою податку на доходи"
+"If enabled, the component will be considered in the Income Tax Deductions report","Якщо ввімкнути, компонент потрапляє у звіт «Утримання ПДФО»"
+"If enabled, the component will not be displayed in the salary slip if the amount is zero","Якщо ввімкнути, компонент із нульовою сумою не показується в розрахунковому листку"
+"If enabled, the value specified or calculated in this component will not contribute to the earnings or deductions. However, it's value can be referenced by other components that can be added or deducted. ","Якщо ввімкнути, сума цього компонента не входить до нарахувань чи утримань, але на неї можуть посилатися інші компоненти, які до них входять."
+"If enabled, this component allows to accrue amounts without adding them to earnings. The accrued balance is tracked in the Employee Benefit Ledger and can be paid out later as needed.","Якщо ввімкнути, суми за цим компонентом накопичуються без додавання до нарахувань. Накопичений залишок ведеться в книзі виплат працівникам, його можна виплатити пізніше."
+"If enabled, this component will be included in arrear calculations","Якщо ввімкнути, компонент враховується в перерахунках"
+"If enabled, total no. of working days will include holidays, and this will reduce the value of Salary Per Day","Якщо ввімкнути, загальна кількість робочих днів включає святкові та вихідні дні, що зменшує зарплату за день"
+"If greater than zero, this sets the maximum benefit amount assignable to any employee","Якщо більше за нуль, це найбільша сума виплати, яку можна призначити працівнику"
+"If selected, the value specified or calculated in this component will not contribute to the earnings or deductions. However, it's value can be referenced by other components that can be added or deducted. ","Якщо вибрано, сума цього компонента не входить до нарахувань чи утримань, але на неї можуть посилатися інші компоненти, які до них входять."
 Image Alternative Text,Альтернативний текст зображення
 Image Description,Опис зображення
 Import Data from Spreadsheet,Імпорт даних із таблиці
+"In case of any error during this background process, the system will add a comment about the error on this Payroll Entry and revert to the Submitted status","Якщо під час цього фонового процесу станеться помилка, система додасть коментар про неї до цього нарахування заробітної плати й поверне статус «Проведено»"
+Include holidays in Total no. of Working Days,Включати святкові та вихідні дні в загальну кількість робочих днів
+Include holidays within leaves as leaves,Рахувати святкові та вихідні дні в межах відпустки як дні відпустки
+Income from Other Sources,Дохід з інших джерел
+Income Tax Amount,Сума ПДФО
+Income Tax Breakup,Розрахунок ПДФО
+Income Tax Component,Компонент ПДФО
+Income Tax Computation,Розрахунок податку на доходи
+Income Tax Deducted Till Date,Утримано ПДФО на дату
+Income Tax Deductions,Утримання ПДФО
+Income Tax Slab,Шкала податку на доходи
+Income Tax Slab is mandatory since the Salary Structure {0} has a tax component {1},Потрібно вказати шкалу податку на доходи: структура зарплати {0} містить податковий компонент {1}
+Income Tax Slab must be effective on or before Payroll Period Start Date: {0},Шкала податку на доходи має діяти на дату початку розрахункового періоду або раніше: {0}
+Income Tax Slab not set in Salary Structure Assignment: {0},У призначенні структури зарплати не вказано шкалу податку на доходи: {0}
+Income Tax Slab: ,Шкала податку на доходи:
+Income Tax Slab: {0} is disabled,Шкалу податку на доходи {0} вимкнено
 Incoming Bills (Purchase Invoice),Вхідні рахунки (рахунок постачальника)
 Indicate that Item is available on backorder and not usually pre-stocked,"Позначає, що номенклатура доступна під замовлення й зазвичай не тримається на складі"
+"Indicates the number of leaves that cannot be encashed from the leave balance. E.g. with a leave balance of 10 and 4 Non-Encashable Leaves, you can encash 6, while the remaining 4 can be carried forward or expired","Кількість днів, які не можна компенсувати грошима із залишку відпустки. Наприклад, якщо залишок 10 днів, а таких днів 4, можна компенсувати 6, а решту 4 перенести або анулювати"
+Insufficient Balance,Недостатній залишок
+Insufficient leave balance for Leave Type {0},Недостатній залишок днів для типу відпустки {0}
 Inter Company Purchase Invoice,Внутрішньогруповий рахунок постачальника
+Intern,Стажер
 Internal Customer,Внутрішній клієнт
 Internal Purchase Invoice,Внутрішній рахунок постачальника
 Introduction to Assets,Вступ до модуля «Активи»
 Introduction to CRM,Вступ до CRM
 Introduction to Selling,Вступ до модуля «Продаж»
 Introduction to Stock Entry,Вступ до руху запасів
+Invalid Accrual Component,Неправильний компонент із накопиченням
+Invalid Additional Salary,Неправильне додаткове нарахування
+Invalid Arrear Component,Неправильний компонент перерахунку
+Invalid Benefit Amounts,Неправильні суми виплат
+Invalid Dates,Неправильні дати
+Invalid Leave Ledger Entry,Неправильний запис книги відпусток
+Invalid LWP Days Reversed,Неправильна кількість повернутих днів без збереження зарплати
+Invalid Payroll Payable Account. The account currency must be {0} or {1},Неправильний рахунок розрахунків із працівниками. Валюта рахунку має бути {0} або {1}
 Invalid Print Format,Неправильна друкована форма
 "Inventory, Warehouses, Analysis, and more.","Запаси, склади, аналітика та інше."
 Invoice No.,Номер рахунку-фактури
 Invoice Total,Сума рахунку-фактури
+Is Allocated,Нараховано
+Is Carry Forward,Перенесений залишок
+Is Compensatory,Відгул
+Is Compensatory Leave,Відгул
+Is Earned Leave,Накопичувана відпустка
+Is Expired,Термін дії минув
+Is Flexible Benefit,Гнучка виплата
+Is Income Tax Component,Компонент ПДФО
+Is Leave Without Pay,Без збереження зарплати
+Is Optional Leave,Відпустка на вибір
+Is Partially Paid Leave,Частково оплачувана відпустка
+Is Recurring,Регулярне
+Is Recurring Additional Salary,Регулярне додаткове нарахування
 Is Redisearch Loaded,Redisearch завантажено
+Is Salary Released,Зарплату виплачено
+Is Salary Withheld,Виплату зарплати призупинено
+Is Tax Applicable,Оподатковується ПДФО
 Item Search Settings,Параметри пошуку номенклатури
 Item Shortage Summary,Зведення про дефіцит номенклатури
 "Item, Customer, Supplier and Quotation","Номенклатура, клієнт, постачальник і комерційна пропозиція"
@@ -147,7 +522,11 @@ Item-wise Annual Sales,Річні продажі за номенклатурою
 Items Catalogue,Каталог номенклатури
 Items to Order and Receive,Номенклатура до замовлення та отримання
 Items with higher ranking will be shown higher,Номенклатура з вищим рейтингом показується вище
+Jan,Січ
 Journal,Запис журналу
+July,Липень
+June,Червень
+Last Day,Останній день
 Lead / Customer / Supplier,Лід / клієнт / постачальник
 "Lead, Opportunity, Customer, and more.","Лід, можливість, клієнт та інше."
 Learn Accounting,Вивчити бухгалтерський облік
@@ -156,6 +535,54 @@ Learn Manufacturing,Вивчити виробництво
 Learn Procurement,Вивчити закупівлі
 Learn Project Management,Вивчити управління проєктами
 Learn Sales Management,Вивчити управління продажами
+Leave,Відпустка
+Leave Allocation,Нарахування відпустки
+Leave Allocation Exists,Нарахування відпустки вже існує
+Leave allocation {0} is linked with the Leave Application {1},Нарахування відпустки {0} пов’язане із заявою на відпустку {1}
+Leave Allocations,Нарахування відпусток
+Leave Application,Заява на відпустку
+Leave application is linked with leave allocations {0}. Leave application cannot be set as leave without pay,Заява на відпустку пов’язана з нарахуваннями {0}. Її не можна зробити відпусткою без збереження зарплати
+Leave Application period cannot be across two non-consecutive leave allocations {0} and {1}.,Період заяви на відпустку не може охоплювати два несуміжні нарахування {0} і {1}.
+Leave Applications by Type,Заяви на відпустку за типами
+Leave Approver,Відповідальний за погодження відпусток
+Leave Approver is mandatory,Потрібно вказати відповідального за погодження відпусток
+Leave Approver Name,Ім’я відповідального за погодження відпусток
+Leave Balance,Залишок відпустки
+Leave Balance Before Application,Залишок відпустки до заяви
+Leave Balance Summary,Зведення залишків відпусток
+Leave Block List,Список заборонених для відпустки дат
+Leave Blocked,Відпустку заборонено
+"Leave cannot be allocated before {0}, as leave balance has already been carry-forwarded in the future leave allocation record {1}",Відпустку не можна нарахувати до {0}: залишок уже перенесено в пізніший запис нарахування {1}
+"Leave cannot be applied/cancelled before {0}, as leave balance has already been carry-forwarded in the future leave allocation record {1}",Відпустку не можна оформити або скасувати до {0}: залишок уже перенесено в пізніший запис нарахування {1}
+Leave Control Panel,Панель керування відпустками
+Leave Details,Дані про відпустки
+Leave Encashment,Компенсація відпустки
+Leave Encashment Amount Per Day,Сума компенсації відпустки за день
+Leave for optional holiday,Відпустка у святковий день на вибір
+Leave Ledger Entry,Запис книги відпусток
+"Leave Ledger Entry's To date needs to be after From date. Currently, From Date is {0} and To Date is {1}","«До дати» в записі книги відпусток має бути пізніше за «Від дати». Зараз «Від дати» - {0}, «До дати» - {1}"
+Leave of type {0} cannot be longer than {1}.,Відпустка типу {0} не може бути довшою за {1}.
+Leave Period,Період відпусток
+Leave Policy,Правила відпусток
+Leave Policy Assignment,Призначення правил відпусток
+Leave Setup,Налаштування відпусток
+Leave Type,Тип відпустки
+Leave Type can either be compensatory or earned leave.,"Тип відпустки може бути або відгулом, або накопичуваною відпусткою."
+Leave Type can either be without pay or partial pay,"Тип відпустки може бути або без збереження зарплати, або частково оплачуваним"
+Leave Type Name,Назва типу відпустки
+Leave Type {0} cannot be allocated since it is leave without pay,Для типу відпустки {0} дні не нараховуються: це відпустка без збереження зарплати
+Leave Type {0} cannot be carry-forwarded,Залишок типу відпустки {0} не переноситься
+Leave Without Pay,Без збереження зарплати
+Leave Without Pay does not match with approved {} records,Кількість днів без збереження зарплати не відповідає погодженим записам ({})
+Leave(s) Allocated,Нараховано днів відпустки
+Leave(s) Expired,Анульовано днів відпустки
+Leave(s) Pending Approval,"Дні відпустки, що очікують погодження"
+Leave(s) Taken,Використано днів відпустки
+Leaves,Відпустки
+Leaves Expired,Дні відпустки анульовано
+Leaves Pending Approval,"Дні відпустки, що очікують погодження"
+Leaves per Year,Днів відпустки на рік
+Leaves you can avail against a holiday you worked on. You can claim Compensatory Off Leave using Compensatory Leave Request. Click {0} to know more,"Дні відпочинку за роботу у святковий або вихідний день. Відгул оформлюється заявою на відгул. Натисніть {0}, щоб дізнатися більше"
 Let's begin your journey with ERPNext,Почнімо роботу з ERPNext
 Let's Set Up the Assets Module.,Налаштуймо модуль «Активи».
 Let's Set Up the Buying Module.,Налаштуймо модуль «Купівля».
@@ -164,110 +591,318 @@ Let's Set Up the Selling Module.,Налаштуймо модуль «Прода�
 Let's Set Up the Stock Module.,Налаштуймо модуль «Інвентар».
 Let's Set Up Your Accounts and Taxes.,Налаштуймо бухгалтерський облік і податки.
 Let's Set Up Your CRM.,Налаштуймо CRM.
+Liability Account,Рахунок зобов’язань
+"Liability account credited for employer contributions. Applicable only for Employer Contribution components, where Account is debited as the expense.","Рахунок зобов’язань, що кредитується на суму внесків роботодавця. Лише для компонентів із типом «Внесок роботодавця», де рахунок компонента дебетується як витрати."
+Lifecycle,Кадрові події
 "Link to redirect Guest on actions that need login such as add to cart, wishlist, etc. <b>E.g.: /login</b>","Посилання, на яке перенаправляється гість у діях, що потребують входу (додати в кошик, список бажань тощо). <b>Наприклад: /login</b>"
 List this Item in multiple groups on the website.,Показувати цю номенклатуру в кількох групах на сайті.
 Loading,Завантаження
+Loan cannot be repayed from salary for Employee {0} because salary is processed in currency {1},"Позику не можна погасити із зарплати працівника {0}, бо зарплата нараховується у валюті {1}"
+Loan Repayment,Погашення позики
 Location-wise Asset Value,Вартість активів за місцем
 Login Required to View Products,Для перегляду товарів потрібен вхід
+LWP Days Reversed ({0}) does not match actual Payroll Corrections total ({1}) for employee {2} from {3} to {4},Кількість повернутих днів без збереження зарплати ({0}) не збігається із сумою коригувань зарплати ({1}) для працівника {2} за період з {3} по {4}
+Make Bank Entry,Створити банківський запис
 Manage Stock Movements,Керувати рухом запасів
+Mandatory Benefit Application,Заява на виплату обов’язкова
+Mandatory fields required in {0},У {0} потрібно заповнити обов’язкові поля
 Manufacturing module is all set up!,Модуль «Виробництво» налаштовано!
+Mar,Бер
 Masters,Довідники
 Masters &amp; Reports,Довідники та звіти
 Material Request Analysis,Аналіз заявок на матеріали
+Max Benefit Amount (Yearly),Найбільша сума виплати (за рік)
+Max Benefits (Amount),Найбільша сума виплат
+Max working hours against Timesheet,Найбільша кількість робочих годин за табелем
+Maximum Benefit Amount,Найбільша сума виплати
+Maximum Carry Forwarded Leaves,Найбільша кількість перенесених днів
+Maximum Consecutive Leaves Allowed,Найбільша кількість днів відпустки поспіль
+Maximum Consecutive Leaves Exceeded,Перевищено кількість днів відпустки поспіль
+Maximum Encashable Leaves,Найбільша кількість днів для грошової компенсації
+Maximum Leave Allocation Allowed per Leave Period,"Найбільша кількість днів, що нараховується за період відпусток"
+May,Травень
 Mention if non-standard Receivable account,"Вкажіть, якщо рахунок дебіторської заборгованості нестандартний"
+Minimum calendar days required since Date of Joining to apply for this leave,"Скільки календарних днів має минути від дати прийняття на роботу, щоб подати заяву на цю відпустку"
+Missing Mandatory Field,Не заповнено обов’язкове поле
+Missing Opening Entries,Немає початкових залишків
+Missing Payment Account,Не вказано рахунок оплати
+Missing Tax Slab,Не вказано шкалу податку
+Missing value for filters,Не заповнено фільтри
 Mobile no,Номер мобільного
 Models,Моделі
 Module Settings,Налаштування модуля
+Month To Date,З початку місяця
+Month To Date(Company Currency),З початку місяця (у валюті компанії)
+Monthly Attendance Sheet,Місячний табель обліку явки
 More Options,Інші дії
+More than one selection for {0} not allowed,Для {0} можна вибрати лише одне значення
+Multiple Additional Salaries with overwrite property exist for Salary Component {0} between {1} and {2}.,Є кілька додаткових нарахувань із заміною суми для компонента зарплати {0} за період з {1} по {2}.
 My own business,Мій власний бізнес
+Name error,Помилка в назві
 Narration,Опис операції
+Net Pay,До виплати
+Net Pay (Company Currency),До виплати (у валюті компанії)
+Net Pay cannot be less than 0,Сума до виплати не може бути меншою за 0
+Net pay cannot be negative,Сума до виплати не може бути від’ємною
+Net Pay Info,Сума до виплати
 Net Payable,До сплати
+Net Salary Amount,Сума зарплати до виплати
 New Customer,Новий клієнт
 New Fiscal Year {0} - Review Required,Новий фінансовий рік {0}: перевірте налаштування
 New Item,Нова номенклатура
 New Journal Entry,Новий запис журналу
+New Leave(s) Allocated,Нараховано нових днів відпустки
+New Leaves Allocated,Нараховано нових днів відпустки
 New Opportunity (Last 1 Month),Нові можливості (за останній місяць)
 New Payment Entry,Новий платіж
 Nil,Немає
+No active or default Salary Structure found for employee {0} for the given dates,Не знайдено чинної структури зарплати для працівника {0} на вказані дати
+No Employee Found,Працівників не знайдено
+No employees found,Працівників не знайдено
+No employees found for the mentioned criteria:<br>Company: {0}<br> Currency: {1}<br>Payroll Payable Account: {2},За цими умовами працівників не знайдено:<br>Компанія: {0}<br> Валюта: {1}<br>Рахунок розрахунків із працівниками: {2}
+No Employees Selected,Не вибрано працівників
+No Holiday List was found for Employee {0} or their company {1} for date {2}. Please assign through {3},Не знайдено календаря святкових днів для працівника {0} або компанії {1} на дату {2}. Призначте його через {3}
 No invoices in this period,За цей період немає рахунків-фактур
+No leaves have been allocated.,Дні відпустки не нараховано.
 No pending balance to confirm,Немає сальдо для підтвердження
 No pending bills,Немає неоплачених рахунків
 No pending orders,Немає невиконаних замовлень
 No purchase invoices in this period,За цей період немає рахунків-фактур на покупку
+No salary slip found to submit for the above selected criteria OR salary slip already submitted,За вибраними умовами немає розрахункових листків для проведення АБО їх уже проведено
+No Salary Structure Assignment found for employee {0} on or before {1},Не знайдено призначення структури зарплати для працівника {0} на {1} або раніше
+No Salary Structures,Немає структур зарплати
 No stock in hand,Немає запасів на складі
 No transactions in this period,За цей період немає операцій
 No vouchers in this period,За цей період немає документів
+Non Taxable Earnings,"Нарахування, що не оподатковуються"
+Non-Encashable Leaves,"Дні, які не компенсуються грошима"
 Not Due,Не прострочено
 Note: Please create Sales Orders from individual Quotations to select from among Alternative Items.,"Примітка: щоб вибрати з альтернативної номенклатури, створюйте замовлення покупця з кожної комерційної пропозиції окремо."
+Note: Total allocated leaves {0} shouldn't be less than already approved leaves {1} for the period,"Зауваження: усього нарахованих днів ({0}) не може бути менше, ніж уже погоджених днів відпустки ({1}) за період"
+"Note: Your salary slip is password protected, the password to unlock the PDF is of the format {0}.",Зауваження: ваш розрахунковий листок захищено паролем. Формат пароля для відкриття PDF: {0}.
 Nothing yet - starting fresh,Поки нічого - починаю з нуля
+Nov,Лист
 Number of drafts,Кількість чернеток
+Number Of Employees,Кількість працівників
+Number of Employees on Leave (This Month),Працівників у відпустці (цього місяця)
+Number of Employees on Leave (Today),Працівників у відпустці (сьогодні)
+Number of Leaves,Кількість днів
 Number of Updates,Кількість оновлень
+Number of Withholding Cycles,Кількість циклів призупинення
+Oct,Жовт
 Offers to Display,Пропозиції для показу
 Oldest Items,Найстаріша номенклатура
 On Backorder,Під замовлення
+Only expired allocation can be cancelled,"Скасувати можна лише нарахування, термін дії якого минув"
+Only Leave Applications with status 'Approved' and 'Rejected' can be submitted,Провести можна лише заяви на відпустку зі статусом «Схвалено» або «Відхилено»
+Only users with the {0} role can create backdated leave applications,Створювати заяви на відпустку минулою датою можуть лише користувачі з роллю {0}
 Open <strong>Frappe Builder</strong>,Відкрити <strong>Frappe Builder</strong>
+Open Employee Leave Balance,Відкрити залишок відпусток працівників
+Open Now,Відкрити
+Open Salary Register,Відкрити зарплатну відомість
 Open ToDos,Відкриті завдання
 Opportunities via Campaigns,Можливості за кампаніями
 Opportunity Trends,Тенденції можливостей
+Optional Holiday List not set for leave period {0},Для періоду відпусток {0} не вказано календар святкових днів на вибір
+Optional Leaves are holidays that Employees can choose to avail from a list of holidays published by the company.,"Відпустка на вибір - це святкові дні зі списку, опублікованого компанією, які працівник може взяти за бажанням."
 Order Number,Номер замовлення
 Order Total,Сума замовлення
 Orders to Bill,Продажі без рахунку
 Orders to Deliver,До відвантаження
+Organizational Chart,Організаційна структура
 Original Invoice,Початковий рахунок-фактура
 Our books show {0} ________________ Dr / Cr.,За даними нашого обліку: {0} ________________ Дт / Кт.
+Outgoing Salary,Виплачена зарплата
+Over Allocation,Нарахування понад тривалість періоду
 Overdue Sales Invoices,Прострочені рахунки клієнтам
+Overtime Slip creation is queued. It may take a few minutes,Створення листків надурочних годин поставлено в чергу. Це може тривати кілька хвилин
+Overtime Slip Step,Етап листків надурочних годин
+Overtime Slip submission is queued. It may take a few minutes,Проведення листків надурочних годин поставлено в чергу. Це може тривати кілька хвилин
+Overwrite Salary Structure Amount,Замінити суму зі структури зарплати
+Overwrite Salary Structure Amount is disabled as the Salary Component: {0} not part of the Salary Structure: {1},"Параметр «Замінити суму зі структури зарплати» вимкнено, бо компонента зарплати {0} немає в структурі зарплати {1}"
+Part-time,Неповний робочий час
 Particulars,Опис операції
+Password Policy,Правило створення пароля
+Password policy cannot contain spaces or simultaneous hyphens. The format will be restructured automatically,Правило створення пароля не може містити пробілів або кількох дефісів поспіль. Формат буде змінено автоматично
+Password policy for Salary Slips is not set,Не задано правило створення пароля для розрахункових листків
+Pay a one-off amount,Нарахуйте разову суму
+Payment Account is mandatory,Потрібно вказати рахунок оплати
 Payment Advice,Повідомлення про оплату
+Payment Date,Дата виплати
+Payment Days,Оплачувані дні
+Payment Days Calculation Help,Довідка щодо розрахунку оплачуваних днів
+Payment Days calculations are based on these Payroll Settings,Оплачувані дні розраховуються за цими налаштуваннями зарплати
+Payment Days Dependency,Залежність від оплачуваних днів
+Payment of {0} from {1} to {2},Виплата {0} за період з {1} по {2}
 Payment Success Url,Адреса після успішної оплати
 Payments Made,Здійснено платежів
 Payments Received,Отримано платежів
+Payout Method,Спосіб виплати
+Payout Unclaimed Amount in Final Payroll Cycle,Виплатити незатребувану суму в останньому розрахунковому циклі
+Payroll,Зарплата
+Payroll Based On,Основа розрахунку зарплати
+Payroll Cost Center,Центр витрат для зарплати
+Payroll Cost Centers,Центри витрат для зарплати
+Payroll Date,Дата нарахування
+Payroll date can not be greater than employee's relieving date.,Дата нарахування не може бути пізніше за дату звільнення працівника.
+Payroll date can not be less than employee's joining date.,Дата нарахування не може бути раніше за дату прийняття працівника.
+Payroll date is mandatory for non-recurring type additional salaries.,Для нерегулярних додаткових нарахувань потрібно вказати дату нарахування.
+Payroll Employee Detail,Працівник у нарахуванні зарплати
+Payroll Entry cancellation is queued. It may take a few minutes,Скасування нарахування заробітної плати поставлено в чергу. Це може тривати кілька хвилин
+Payroll Frequency,Періодичність нарахування
+Payroll Info,Відомості про нарахування
+Payroll Number,Номер нарахування
+Payroll Payable Account,Рахунок розрахунків із працівниками
+Payroll Period,Розрахунковий період
+Payroll Period Date,Дата розрахункового періоду
+Payroll Periods,Розрахункові періоди
+Payroll Reports,Звіти про зарплату
+Payroll Settings,Налаштування зарплати
 PDC (Draft),Чек із майбутньою датою (чернетка)
 Pending bills as on {0},Неоплачені рахунки станом на {0}
 Pending Value,Вартість залишку
+Percent of CTC (%),Частка витрат на працівника (%)
 Percent Progress,"Прогрес, %"
+Performance,Оцінювання персоналу
 Permission Manager,Менеджер дозволів
 Pick one party or one account in the report filters to print a ledger statement with running balance.,"Щоб надрукувати виписку з поточним сальдо, виберіть у фільтрах звіту одного контрагента або один рахунок."
+Piecework,Відрядна робота
+Please assign a Salary Structure for Employee {0} applicable from or before {1} first,"Спочатку призначте працівнику {0} структуру зарплати, що діє з {1} або раніше"
 "Please confirm this balance by {0}. If it does not agree with your books, please send us your statement of account for the period so that we can reconcile the difference.","Просимо підтвердити це сальдо до {0}. Якщо воно не збігається з вашим обліком, надішліть нам вашу виписку з рахунку за цей період, щоб ми могли звірити розбіжності."
 "Please resolve the errors in the Error Log, then book the failed invoices with a new Process Deferred Accounting. Failed run: {0}","Усуньте помилки з журналу помилок, а потім проведіть невдалі рахунки новим документом «Обробка обліку майбутніх періодів». Невдалий запуск: {0}"
+Please see attachment,Розрахунковий листок у вкладенні
+Please select an Applicant,Виберіть заявника
+Please select at least one employee to perform this action.,"Щоб виконати цю дію, виберіть принаймні одного працівника."
+Please select From Date and Payroll Frequency first,Спочатку виберіть «Від дати» та періодичність нарахування
+Please select From Date.,Виберіть «Від дати».
+Please select the salary slips to email,"Виберіть розрахункові листки, які потрібно надіслати"
+"Please set ""Default Payroll Payable Account"" in Company Defaults",Задайте «Рахунок розрахунків із працівниками за замовчуванням» у картці компанії
+Please set account in Salary Component {0},Задайте рахунок для компонента зарплати {0}
+Please set cost to company(CTC) for employee {0} in the {1},Укажіть витрати (CTC) для працівника {0} у {1}
+Please set default template for Leave Approval Notification in HR Settings.,Задайте шаблон листа «Погодження відпустки» в налаштуваннях персоналу.
+Please set default template for Leave Status Notification in HR Settings.,Задайте шаблон листа «Статус відпустки» в налаштуваннях персоналу.
+Please set employee's total cost to company to see CTC breakup.,"Щоб побачити структуру витрат на працівника, укажіть їх загальну суму."
+Please set expense and liability accounts in Salary Component {0},Задайте рахунки витрат і зобов’язань для компонента зарплати {0}
+Please set Payroll based on in Payroll settings,Задайте основу розрахунку зарплати в налаштуваннях зарплати
+Please set the Date Of Joining for employee {0},Укажіть дату прийняття на роботу для працівника {0}
+Please set {0} to get CTC report,"Щоб отримати звіт про витрати на працівника, укажіть {0}"
+"Please specify {0} and {1} (if any), for the correct tax calculation in future salary slips.","Укажіть {0} та {1} (за наявності), щоб податок у наступних розрахункових листках був правильним."
 Please take necessary action,Виконайте необхідні дії
 Posting / Transaction Date,Дата проведення / операції
 Prepared By,Підготував(ла)
+Present,Присутній
+Preview Salary Slip,Переглянути розрахунковий листок
 Prices will not be shown if Price List is not set,"Ціни не показуватимуться, якщо не вказано прайс-лист"
 Print Format Builder (New),Конструктор форматів друку (новий)
+Printed On {0},Надруковано {0}
+Privilege Leave,Оплачувана відпустка
+Probation,Випробувальний термін
+Process Payroll Accounting Entry based on Employee,Проводити зарплату окремо за кожним працівником
 Production Planning,Планування виробництва
 Products per Page,Товарів на сторінці
 "Products, Purchases, Analysis, and more.","Товари, закупівлі, аналітика та інше."
 "Products, Raw Materials, BOM, Work Order, and more.","Вироби, сировина, специфікація, виробниче замовлення та інше."
 "Products, Sales, Analysis, and more.","Товари, продажі, аналітика та інше."
+Professional Tax Deductions,Утримання професійного податку
+Profile Sections,Розділи профілю
 PROFORMA INVOICE,РАХУНОК-ПРОФОРМА
 Project ID,Код проєкту
+Provident Fund Deductions,Утримання до резервного фонду
 Purchase an Asset,Придбати актив
 Purchase an Asset Item,Придбати номенклатуру активу
 Purchase Orders Outstanding,Невиконані замовлення на купівлю
 Purchases Billed,Отримано рахунків
 Purchases to Bill,Закупівлі без рахунку
 Purchases to Receive,До отримання
+Puts an employee on a salary structure with their base pay from a date. See [Salary Structure Assignment](https://docs.frappe.io/hr/salary-structure-assignment).,Призначає працівнику структуру зарплати й оклад із певної дати. Див. [Призначення структури зарплати](https://docs.frappe.io/hr/salary-structure-assignment).
 Quick Access,Швидкий доступ
+Quick Filters,Швидкі фільтри
 Quotation Series,Серія комерційних пропозицій
 Rack,Стелаж
 Ranking,Рейтинг
+Reason for Withholding Salary,Причина призупинення виплати зарплати
 Receipt No,Номер чека
 Received Payment as Above,Зазначену вище оплату отримано
 Received Qty.,Отримана кількість
 Recommended Items,Рекомендована номенклатура
 Recommended/Similar Items,Рекомендовані/схожі товари
+Recruitment,Підбір персоналу
+Recruitment Analytics,Аналіз підбору персоналу
 Redirect on Action,Перенаправлення при дії
 Redisearch Warning,Попередження Redisearch
+Reducing maximum leaves allowed after allocation may cause scheduler to allocate incorrect number of earned leaves. Proceed with caution.,"Якщо зменшити найбільшу кількість днів після нарахування, автоматичне нарахування накопичуваних відпусток може стати неправильним. Будьте обережні."
 Reference / Cheque Date,Дата чека / документа-підстави
 Reference / Cheque No.,Номер чека / документа-підстави
+Reference: {0},Посилання: {0}
+Release Withheld Salaries,Виплатити призупинену зарплату
+Released,Виплачено
+Remove if Zero Valued,"Вилучати, якщо сума нульова"
+Repay From Salary can be selected only for term loans,Погашення із зарплати можна вибрати лише для строкових позик
+Repeated Salary Component,Повторний компонент зарплати
 "Replies to this email do not reach {0}. To reply, open the document.","{0} не отримає відповіді на цей лист. Щоб відповісти, відкрийте документ."
 Reports &amp; Masters,Звіти та довідники
 Retail,Роздрібна торгівля
+Retention Bonus,Премія за збереження персоналу
+Retry Failed,Повторити для помилкових
+Retry Failed Allocations,Повторити помилкові нарахування
+Retry Successful,Повторення успішне
+Retrying allocations,Повторення нарахувань
 Return Invoice,Повернення чека
 Review Chart of Accounts,Переглянути план рахунків
 Review Fixed Asset Accounts,Переглянути рахунки основних засобів
 Review Stock Settings,Переглянути параметри запасів
+Review the salary register,Перегляньте зарплатну відомість
+Role Allowed to Create Backdated Leave Application,"Роль, якій дозволено створювати заяви на відпустку минулою датою"
+Round to the Nearest Integer,Заокруглювати до цілого
+Rounding,Заокруглення
+Row #{0}: Cannot set amount or formula for Salary Component {1} with Variable Based On Taxable Salary,"Рядок {0}: для компонента зарплати {1}, що залежить від оподатковуваної зарплати, не можна задати суму або формулу"
+Row #{0}: The {1} Component has the options {2} and {3} enabled.,Рядок {0}: для компонента {1} увімкнено параметри {2} і {3}.
+Row #{0}: Timesheet amount will overwrite the Earning component amount for the Salary Component {1},Рядок {0}: сума за табелем замінить суму нарахування за компонентом зарплати {1}
 Row Added to Table Field,Додано рядок у поле таблиці
+Row {0}: Paid amount {1} is greater than pending accrued amount {2} against loan {3},Рядок {0}: сплачена сума {1} більша за непогашену нараховану суму {2} за позикою {3}
+Run payroll,Нарахуйте зарплату
+Run your first payroll,Перше нарахування зарплати
+"Salary already processed for period between {0} and {1}, Leave application period cannot be between this date range.","Зарплату за період з {0} по {1} уже нараховано, період заяви на відпустку не може в нього потрапляти."
+Salary breakup based on Earning and Deduction.,Склад зарплати за нарахуваннями та утриманнями.
+Salary Component,Компонент зарплати
+Salary Component Account,Рахунок компонента зарплати
+Salary Component for timesheet based payroll.,Компонент зарплати для оплати за табелем.
+Salary Component Type,Тип компонента зарплати
+Salary Component {0} cannot be selected more than once in Employee Benefits,Компонент зарплати {0} можна вибрати у виплатах працівникам лише один раз
+Salary Component {0} is currently not used in any Salary Structure.,Компонент зарплати {0} не використовується в жодній структурі зарплати.
+Salary Detail,Рядок зарплати
+Salary Payments Based On Payment Mode,Виплата зарплати за способами оплати
+Salary Payments via ECS,Виплата зарплати через ECS
+Salary Register,Зарплатна відомість
+Salary Slip,Розрахунковий листок
+Salary Slip already exists for {0} for the given dates,Розрахунковий листок для {0} на вказані дати вже існує
+Salary Slip Based on Timesheet,Розрахунковий листок за табелем
+Salary Slip creation is queued. It may take a few minutes,Створення розрахункових листків поставлено в чергу. Це може тривати кілька хвилин
+Salary slip emails have been enqueued for sending. Check {0} for status.,Листи з розрахунковими листками поставлено в чергу. Стан надсилання: {0}.
+Salary Slip ID,Номер розрахункового листка
+Salary Slip Leave,Відпустка в розрахунковому листку
+Salary Slip of employee {0} already created for this period,Розрахунковий листок працівника {0} за цей період уже створено
+Salary Slip of employee {0} already created for time sheet {1},Розрахунковий листок працівника {0} за табелем {1} уже створено
+Salary Slip submission is queued. It may take a few minutes,Проведення розрахункових листків поставлено в чергу. Це може тривати кілька хвилин
+Salary Slip Timesheet,Табель у розрахунковому листку
+Salary Slip {0} failed for Payroll Entry {1},"Розрахунковий листок {0} не проведено, нарахування заробітної плати {1}"
+Salary Slip {0} failed. You can resolve the {1} and retry {0}.,Помилка: розрахунковий листок {0}. Виправте {1} і повторіть {0}.
+"Salary Slips already exist for employees {}, and will not be processed by this payroll.","Для працівників {} розрахункові листки вже існують, у цьому нарахуванні їх не буде."
+Salary Slips Created,Розрахункові листки створено
+Salary Slips Submitted,Розрахункові листки проведено
+Salary Slips submitted for period from {0} to {1},Проведено розрахункові листки за період з {0} по {1}
+Salary Structure,Структура зарплати
+Salary Structure Assignment,Призначення структури зарплати
+Salary Structure Assignment Exists,Призначення структури зарплати вже існує
+Salary Structure Assignment field,Поле призначення структури зарплати
+Salary Structure Assignment for Employee already exists,Призначення структури зарплати для цього працівника вже існує
+Salary Structure Missing,Немає структури зарплати
+Salary Structure {0} does not belong to company {1},Структура зарплати {0} не належить компанії {1}
+Salary Structure: ,Структура зарплати:
+Salary Structures updated successfully,Структури зарплати оновлено
+Salary Withholding,Призупинення виплати зарплати
+Salary Withholding Cycle,Цикл призупинення виплати зарплати
+Salary Withholding {0} already exists for employee {1} for the selected period,Призупинення виплати зарплати {0} для працівника {1} за вибраний період уже існує
 Sales Invoiced,Виставлено рахунків
 Sales Orders Outstanding,Невиконані замовлення на продаж
 Sales orders still waiting to be delivered or billed.,"Замовлення клієнтів, що очікують відвантаження або рахунку."
@@ -277,74 +912,203 @@ Save Quotations as Draft,Зберігати комерційні пропози�
 Scrap & Process Loss,Брак і технологічні втрати
 Search and SEO,Пошук і SEO
 Search Index Fields,Поля індексу пошуку
+See CTC Break-up,Переглянути структуру витрат на працівника
+Select Payment Account,Виберіть рахунок оплати
+Select Payment Account to make Bank Entry,"Виберіть рахунок оплати, щоб створити банківський запис"
+Select Payroll Frequency.,Виберіть періодичність нарахування.
+Select the date after which this Leave Allocation will expire.,"Виберіть дату, після якої це нарахування відпустки втратить чинність."
+Select the date from which this Leave Allocation will be valid.,"Виберіть дату, з якої діє це нарахування відпустки."
+Select the Employee for which you want to allocate leaves.,"Виберіть працівника, якому потрібно нарахувати дні відпустки."
+Select the Employee.,Виберіть працівника.
+Select the end date for your Leave Application.,Виберіть дату закінчення відпустки.
+"Select the Leave Type like Sick leave, Privilege Leave, Casual Leave, etc.","Виберіть тип відпустки, наприклад лікарняний або щорічну відпустку."
+Select the start date for your Leave Application.,Виберіть дату початку відпустки.
+"Select type of leave the employee wants to apply for, like Sick Leave, Privilege Leave, Casual Leave, etc.","Виберіть тип відпустки, на яку подається заява, наприклад лікарняний або щорічну відпустку."
+Select your Leave Approver i.e. the person who approves or rejects your leaves.,"Виберіть відповідального за погодження відпусток - того, хто погоджує або відхиляє ваші заяви."
+Self-approval for leaves is not allowed,Погоджувати власну відпустку не дозволено
+Sender Copy,Копія відправнику
+Sep,Вер
 Services / Consulting,Послуги / консалтинг
+Set Assignment Details,Параметри призначення
+Set opening balances for earnings and taxes from the previous employer,Укажіть початкові суми нарахувань і податків від попереднього роботодавця
+Set the Payment Account in {0} before making the bank entry,"Перш ніж створювати банківський запис, укажіть рахунок оплати в {0}"
 Set Up a Company,Налаштувати компанію
 Set up your Warehouse,Налаштувати склад
+Set your holidays,Задайте святкові та вихідні дні
+Set {0} for selected employees,Задати {0} для вибраних працівників
 Settings - {0},Налаштування: {0}
 Setup a Warehouse,Налаштувати склад
 Setup Your Letterhead,Налаштувати фірмовий бланк
+Shared document with the user {0} with 'Submit' permission,Користувачу {0} надано доступ до документа з правом «Провести»
+Shift & Attendance,Зміни та облік явки
+Shift Request Approver,Відповідальний за погодження змін
 Short Description for List View,Короткий опис для списку
 Short Website Description,Короткий опис для сайту
 Show a slideshow at the top of the page,Показувати слайдшоу вгорі сторінки
 Show Apply Coupon Code,Показувати застосування промокоду
 Show Contact Us Button,Показувати кнопку «Зв’язатися з нами»
+Show Employer Contributions,Показувати внески роботодавця
+Show Leave Balances in Salary Slip,Показувати залишки відпусток у розрахунковому листку
 Show Price,Показувати ціну
 Show Price in Quotation,Показувати ціну в комерційній пропозиції
 Show Public Attachments,Показувати публічні вкладення
+Show Salary Slip,Показати розрахунковий листок
 Show Stock Availability,Показувати наявність на складі
 Show Stock availability based on this warehouse.,Показувати наявність за цим складом.
 Show Stock Quantity,Показувати кількість на складі
 "Signature, name and stamp","Підпис, ПІБ і печатка"
+Single Assignment,Окреме призначення
+"Skipping Salary Structure Assignment for the following employees, as Salary Structure Assignment records already exists against them. {0}","Призначення структури зарплати пропущено для таких працівників, бо воно вже існує. {0}"
 SL,№
 Social Login,Вхід через соціальні мережі
 Sort,Сортування
 SR.No,Серійний номер
+Standard Tax Exemption Amount,"Стандартна сума, що не оподатковується"
 Standard with Numbers,Стандартний з номерами рахунків
+"Start and end dates not in a valid Payroll Period, cannot calculate {0}.","Дати початку й кінця не входять у чинний розрахунковий період, розрахувати {0} не можна."
+Start date: {0},Дата початку: {0}
 Statement of Account,Виписка з рахунку
 Statement Of Accounts for {0},Виписка з рахунку для {0}
+Statistical Component,Довідковий компонент
 Stock Information,Інформація про запаси
+Structures have been assigned successfully,Структури призначено
 Sub Total,Проміжний підсумок
 Subject: Confirmation of balance as on {0},Тема: підтвердження сальдо станом на {0}
+Submit Overtime Slips,Провести листки надурочних годин
+Submit Salary Slip,Провести розрахункові листки
+Submit this Leave Application to confirm.,"Проведіть цю заяву на відпустку, щоб підтвердити її."
+Submitting Salary Slips and creating Journal Entry...,Проведення розрахункових листків і створення запису журналу...
+Submitting Salary Slips...,Проведення розрахункових листків...
+Successfully created {0} for employees:,Створено {0} для працівників:
 Supplier Invoice No.,Номер рахунку постачальника
+Sync {0},Синхронізувати {0}
+Syntax error,Синтаксична помилка
+Syntax error in condition: {0} in Income Tax Slab,Синтаксична помилка в умові: {0} у шкалі податку на доходи
 Tabs,Вкладки
+Tax & Benefits,Податки та виплати
 Tax and Charges,Податки та збори
+Tax Deducted Till Date,Утримано податку на дату
+Tax Exemption Declaration,Заява про податкову пільгу
 Tax Masters,Податкові довідники
+Tax on additional salary,Податок на додаткове нарахування
+Tax on flexible benefit,Податок на гнучку виплату
 "Tax-exclusive additional discount carried from a source document, per stock unit.","Додаткова знижка без податків, перенесена з документа-підстави, на одиницю обліку."
+Taxable Earnings Till Date,Оподатковувані нарахування на дату
 Taxable Value,Оподатковувана вартість
 Technology / Software,Технології / програмне забезпечення
+Tenure,Кадрові зміни
 Territory Wise Opportunity Count,Кількість можливостей за територіями
 Territory Wise Sales,Продажі за територіями
 "Thank you, please visit again.","Дякуємо, завітайте до нас знову."
 The Accounts Module is all set up!,Модуль «Бухгалтерський облік» налаштовано!
+The amount exceeds the available balance for Employee Advance {0}. Available amount for return: {1}.,Сума перевищує доступний залишок авансу працівника {0}. Можна повернути: {1}.
 The Assets Module is all set up!,Модуль «Активи» налаштовано!
+The Assigned Salary Structure {0} for the employee {1} does not have a Salary Component configured for Salary Slip based on Timesheet.,"У структурі зарплати {0}, призначеній працівнику {1}, не вказано компонент зарплати для розрахункового листка за табелем."
+The Assigned Salary Structure {0} for the employee {1} is not configured for Salary Slip based on Timesheet.,"Структура зарплати {0}, призначена працівнику {1}, не налаштована для розрахункового листка за табелем."
 The Buying Module is all set up!,Модуль «Купівля» налаштовано!
 The CRM Module is all set up!,CRM налаштовано!
+The currency of {0} should be same as the company's default currency. Please select another account.,Валюта рахунку {0} має збігатися з валютою компанії. Виберіть інший рахунок.
+The date on which Salary Component with Amount will contribute for Earnings/Deduction in Salary Slip. ,"Дата, на яку компонент зарплати із сумою потрапляє в нарахування або утримання розрахункового листка."
+The day of the month when leaves should be allocated,"День місяця, коли потрібно нараховувати дні відпустки"
+The day(s) on which you are applying for leave are holidays. You need not apply for leave.,"Дні, на які ви подаєте заяву, святкові або вихідні. Заява на відпустку не потрібна."
+The days an employee can take of a leave type in a period. See [Leave Allocation](https://docs.frappe.io/hr/leave-allocation).,Скільки днів певного типу відпустки працівник може взяти за період. Див. [Нарахування відпустки](https://docs.frappe.io/hr/leave-allocation).
+"The earnings and deductions that make up a salary, and how each is calculated. See [Salary Structure](https://docs.frappe.io/hr/salary-structure).","Нарахування та утримання, з яких складається зарплата, і правила їх розрахунку. Див. [Структура зарплати](https://docs.frappe.io/hr/salary-structure)."
 The field filters will also work as categories in the <b>Shop by Category</b> page.,Фільтри за полями працюватимуть і як категорії на сторінці <b>«Магазин за категоріями»</b>.
+The first Approver in the list will be set as the default Approver.,Перший відповідальний у списку буде відповідальним за замовчуванням.
+The fraction of Daily Salary per Leave should be between 0 and 1,Частка денної зарплати за день відпустки має бути від 0 до 1
+The fraction of daily wages to be paid for half-day attendance,"Частка денної зарплати, що виплачується за половину відпрацьованого дня"
 The list of pending bills is given below.,Перелік неоплачених рахунків наведено нижче.
+The period from {0} to {1} cannot be longer than {2} days.,Період з {0} по {1} не може бути довшим за {2} днів.
+"The salary slip emailed to the employee will be password protected, the password will be generated based on the password policy.","Розрахунковий листок, надісланий працівнику, буде захищено паролем, створеним за правилом."
 The Selling Module is all set up!,Модуль «Продаж» налаштовано!
 The Stock Module is all set up!,Модуль «Інвентар» налаштовано!
+The weekly offs and public holidays your employees get. See [Holiday List](https://docs.frappe.io/hr/holiday-list).,Вихідні та святкові дні ваших працівників. Див. [Календар святкових днів](https://docs.frappe.io/hr/holiday-list).
+There are more holidays than working days this month.,"Цього місяця святкових і вихідних днів більше, ніж робочих."
+There is no Salary Structure assigned to {0}. First assign a Salary Structure.,Для {0} не призначено структури зарплати. Спочатку призначте її.
+There's no Employee with Salary Structure: {0}. Assign {1} to an Employee to preview Salary Slip,"Немає працівників зі структурою зарплати {0}. Призначте {1} працівнику, щоб переглянути розрахунковий листок"
+"These leaves are holidays permitted by the company however, availing it is optional for an Employee.","Це святкові дні, дозволені компанією, які працівник може взяти за бажанням."
 This amount is in full / part settlement of the listed bills,Ця сума є повною / частковою оплатою наведених рахунків
 This amount is payable by us to you.,Цю суму ми винні вам.
 This amount is receivable by us from you.,Цю суму ви винні нам.
+This error can be due to invalid formula or condition.,Причиною може бути неправильна формула або умова.
+This error can be due to invalid syntax.,Причиною може бути неправильний синтаксис.
+This error can be due to missing or deleted field.,Причиною може бути відсутнє або видалене поле.
+This field allows you to set the maximum number of consecutive leaves an Employee can apply for.,"Тут можна задати найбільшу кількість днів відпустки поспіль, на яку працівник може подати заяву."
+This field allows you to set the maximum number of leaves that can be allocated annually for this Leave Type while creating the Leave Policy,"Тут можна задати найбільшу кількість днів цього типу відпустки, яку можна нарахувати за рік під час створення правил відпусток"
+This is based on the attendance of this Employee,На основі обліку явки цього працівника
+This will overwrite the tax component {0} in the salary slip and tax won't be calculated based on the Income Tax Slabs,"Це замінить податковий компонент {0} у розрахунковому листку, і податок не розраховуватиметься за шкалою податку на доходи"
+This will submit Salary Slips and create accrual Journal Entry. Do you want to proceed?,Буде проведено розрахункові листки та створено запис журналу з нарахування. Продовжити?
 Time Updated,Час оновлення
+Timesheet Details,Дані табеля
+To apply for a Half Day check 'Half Day' and select the Half Day Date,"Щоб узяти половину дня, позначте «Половина дня» і виберіть її дату"
+To date can not be greater than employee's relieving date.,«До дати» не може бути пізніше за дату звільнення працівника.
+To date can not be less than from date,«До дати» не може бути раніше за «Від дати»
+To date can not greater than employee's relieving date,«До дати» не може бути пізніше за дату звільнення працівника
+To date cannot be before from date,«До дати» не може бути раніше за «Від дати»
+"To overwrite the salary component amount for a tax component, please enable {0}","Щоб замінити суму податкового компонента зарплати, увімкніть {0}"
+Too Many Salary Slips,Забагато розрахункових листків
+Too Many Withholding Cycles,Забагато циклів призупинення
 Tools,Інструменти
 Top Suppliers,Найкращі постачальники
 Total (credit),Разом (кредит)
 Total (debit),Разом (дебет)
 Total Active Items,Активна номенклатура
+Total Allocated Leave(s),Усього нараховано днів відпустки
+Total Allocated Leaves,Усього нараховано днів відпустки
+Total allocated leaves are more than maximum allocation allowed for {0} leave type for employee {1} in the period,"Нараховано більше днів, ніж дозволено для типу відпустки {0} працівнику {1} за період"
+Total allocated leaves {0} cannot be less than already approved leaves {1} for the period,"Усього нарахованих днів ({0}) не може бути менше, ніж уже погоджених днів відпустки ({1}) за період"
+Total Cost To Company (CTC),Загальні витрати на працівника (CTC)
+Total Deduction,Усього утримано
+Total Deduction (Company Currency),Усього утримано (у валюті компанії)
+Total Earning,Усього нараховано
+Total Earnings,Усього нараховано
+Total Employer Contribution,Усього внесків роботодавця
 Total Excl. Tax,Разом без податку
+Total Gross Pay,Усього нараховано
+Total in words,Сума словами
+Total in words (Company Currency),Сума словами (у валюті компанії)
+Total Incentive Given(Last month),Заохочення (минулий місяць)
+Total Income Tax,Усього ПДФО
+Total Leave Days,Усього днів відпустки
+Total Leaves Allocated,Усього нараховано днів відпустки
+Total leaves allocated cannot exceed annual allocation of {0}.,Усього нарахованих днів не може бути більше за річну кількість {0}.
+Total leaves allocated is mandatory for Leave Type {0},Для типу відпустки {0} потрібно вказати загальну кількість нарахованих днів
+Total Leaves Encashed,Усього компенсовано днів відпустки
+Total Net Pay,Усього до виплати
+Total of all employee benefits cannot be greater that Max Benefits Amount {0},Сума всіх виплат працівнику не може перевищувати найбільшу суму виплат {0}
+Total Outgoing Salary(Last month),Виплачена зарплата (минулий місяць)
+Total salary booked against this component for this employee from the beginning of the year (payroll period or fiscal year) up to the current salary slip's end date.,Сума за цим компонентом для працівника з початку року (розрахункового періоду або фінансового року) до дати закінчення цього розрахункового листка.
+Total salary booked for this employee from the beginning of the month up to the current salary slip's end date.,Сума зарплати працівника з початку місяця до дати закінчення цього розрахункового листка.
+Total salary booked for this employee from the beginning of the year (payroll period or fiscal year) up to the current salary slip's end date.,Сума зарплати працівника з початку року (розрахункового періоду або фінансового року) до дати закінчення цього розрахункового листка.
+Total Salary Structure,Структур зарплати
 Total Stock Value,Вартість запасів
+Total working hours should not be greater than max working hours {0},Загальна кількість робочих годин не може перевищувати {0}
 Track Material Request,Відстежувати заявку на матеріали
+Training,Навчання
+Transactions cannot be created for an Inactive Employee {0}.,Не можна створити операції для неактивного працівника {0}.
+Travel Request,Заява на відрядження
+Unmarked days,Невідмічені дні
+Unused leaves,Невикористані дні
 Update Reminder,Нагадування про оновлення
+Update Salary Structures,Оновити структури зарплати
 Update Stock Opening Balance,Оновити початкові залишки запасів
 Updating Opening Balances,Оновлення початкових залишків
+Used Leave(s),Використано днів відпустки
+Used Leaves,Використані дні відпустки
+Validate Attendance,Перевірити явку
+Validating Employee Attendance...,Перевірка явки працівників...
+Variable Based On Taxable Salary,Залежить від оподатковуваної зарплати
 Variants,Варіанти
+via Salary Component sync,через синхронізацію компонента зарплати
 View Warehouses,Переглянути склади
 View Website Item,Переглянути товар на сайті
 Voucher Date,Дата документа
 Voucher No.,Номер документа
 Warehouse Stock Summary,Зведення запасів за складами
 Warehouse wise Stock Value,Вартість запасів за складами
+Warning: Insufficient leave balance for Leave Type {0} in this allocation.,Увага: недостатній залишок днів для типу відпустки {0} у цьому нарахуванні.
+Warning: Insufficient leave balance for Leave Type {0}.,Увага: недостатній залишок днів для типу відпустки {0}.
+Warning: Leave application contains following block dates,Увага: заява на відпустку містить заборонені дати
 We confirm the above balance.,Підтверджуємо зазначене вище сальдо.
 Website Content,Вміст сайту
 Website display name,Назва для показу на сайті
@@ -356,6 +1120,7 @@ Welcome Workspace,Стартова сторінка
 What you bill your customers each month.,"Сума рахунків, виставлених клієнтам, по місяцях."
 "What your stock is worth, by item group.",Вартість запасів за групами номенклатури.
 "Where your purchase orders stand: to receive, to bill, or done.","Стан замовлень постачальникам: до отримання, в очікуванні рахунку або виконано."
+Whereas allocation for Compensatory Leaves is automatically created or updated on submission of Compensatory Leave Request.,Нарахування відгулів створюється або оновлюється автоматично під час проведення заяви на відгул.
 Wholesale / Distribution,Оптова торгівля / дистрибуція
 Wiki Feedback,Відгуки Wiki
 Wiki Page Patches,Правки сторінок Wiki
@@ -363,8 +1128,17 @@ Wiki Page Revisions,Версії сторінок Wiki
 Wiki Pages,Сторінки Wiki
 Wiki Settings,Налаштування Wiki
 Wiki Space,Простір Wiki
+Withheld,Виплату призупинено
 Won Opportunities,Виграні можливості
+Working Days,Робочі дні
+Working Days and Hours,Робочі дні та години
+Year To Date,З початку року
+Year To Date(Company Currency),З початку року (у валюті компанії)
+You are not authorized to approve leaves on Block Dates,Ви не маєте права погоджувати відпустки на заборонені дати
+You are not permitted to access the CTC report of another employee.,Ви не маєте доступу до звіту про витрати на іншого працівника.
+You can email at most 2500 salary slips at a time.,За один раз можна надіслати щонайбільше 2500 розрахункових листків.
 You can use any valid Bootstrap 4 markup in this field. It will be shown on your Item Page.,У цьому полі можна використовувати будь-яку коректну розмітку Bootstrap 4. Вона показуватиметься на сторінці товару.
+You do not have permission to complete this action,У вас немає дозволу на цю дію
 You're ready to start your journey with ERPNext,Усе готово для початку роботи з ERPNext
 Your budgets against what you actually spent.,Бюджети порівняно з фактичними витратами.
 Your confirmation,Ваше підтвердження
@@ -372,18 +1146,37 @@ Your CSV file is ready for download,Ваш файл CSV готовий до за
 "Your customers, ranked by what you deliver to them.",Клієнти за обсягом відвантажень.
 "Your income and expenses over the year, and what's left as profit.","Ваші доходи та витрати за рік і прибуток, що залишився."
 Your password was changed by {0},Ваш пароль змінено користувачем {0}
+{0} <br> This error can be due to missing or deleted field.,{0} <br> Причиною може бути відсутнє або видалене поле.
+{0} already allocated for Employee {1} for period {2} to {3},{0} уже нараховано працівнику {1} за період з {2} по {3}
+{0} already exists for employee {1} and period {2},{0} для працівника {1} за період {2} уже існує
 {0} and above,{0} і більше
+{0} applicable after {1} calendar days,{0} можна взяти через {1} календарних днів
 {0} bill,Рахунків: {0}
 {0} bills,Рахунків: {0}
+{0} cannot be more than 366.,{0} не може бути більше за 366.
 {0} filters applied,Застосовано фільтрів: {0}
 {0} has been received,Отримано: {0}
+{0} has {1} enabled,Для {0} увімкнено {1}
 {0} invoice,Рахунків-фактур: {0}
+{0} is an Accrual Component and this will be recorded as a payout in Employee Benefits Ledger,"{0} - компонент із накопиченням, це буде записано як виплату в книзі виплат працівникам"
+{0} is not in Optional Holiday List,{0} немає в календарі святкових днів на вибір
 {0} item,Елементів: {0}
+{0} leaves allocated successfully,Нараховано днів відпустки: {0}
+{0} leaves from allocation for {1} leave type have expired and will be processed during the next scheduled job. It is recommended to expire them now before creating new leave policy assignments.,"Термін дії {0} днів із нарахування для типу відпустки {1} минув, їх буде оброблено наступним плановим завданням. Радимо анулювати їх зараз, перш ніж створювати нові призначення правил відпусток."
+{0} leaves were manually allocated by {1} on {2},"Днів відпустки, нарахованих вручну: {0}. Нараховано: {1}, {2}"
 {0} must be between 0 and 100,{0} має бути від 0 до 100
+{0} must be your own Employee record,{0} має бути вашою карткою працівника
 {0} order,Замовлень: {0}
+{0} Row #{1}: Formula is set but {2} is disabled for the Salary Component {3}.,"{0}, рядок {1}: формулу задано, але параметр {2} для компонента зарплати {3} вимкнено."
+{0} Row #{1}: {2} needs to be enabled for the formula to be considered.,"{0}, рядок {1}: щоб формула діяла, увімкніть {2}."
+"{0} Rows {1}: Salary Component {2} is added more than once. Set a condition on each row, or combine them into one row.","{0}, рядки {1}: компонент зарплати {2} додано кілька разів. Задайте умову в кожному рядку або об’єднайте їх в один."
 {0} Summary,{0}: підсумок
 {0} voucher,Документів: {0}
 {0} vouchers,Документів: {0}
+{0} will be updated for the following Salary Structures: {1}.,{0} буде оновлено в таких структурах зарплати: {1}.
+{0}. Check error log for more details.,{0}. Докладніше див. журнал помилок.
+"{0}: Employee email not found, hence email not sent","{0}: не знайдено електронної адреси працівника, лист не надіслано"
+{0}: From {0} of type {1},"{0}: з {0}, тип {1}"
 {}  Available,{} доступно
 {}  To Deliver,{} до відвантаження
 {}  To Receive,{} до отримання
