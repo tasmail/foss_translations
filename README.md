@@ -12,7 +12,7 @@ On a site without ERPNext the ERPNext texts are simply unused.
 
 A row never replaces a standard translation. The test (`tests/test_catalogue.py`) fails when a key of a catalogue
 is translated by the `version-16` catalogue of Frappe or ERPNext for the same language, except the keys of its
-`EXCEPTIONS` (dashboard labels that Frappe 16 cuts). When upstream translates one of our texts, CI turns red and the row is dropped.
+`EXCEPTIONS` (dashboard labels that Frappe 16 cuts, and standard words that are wrong in ERPNext). When upstream translates one of our texts, CI turns red and the row is dropped.
 
 Rows for mails and print formats cover only texts of Frappe and ERPNext: this app is merged last, so a row for a text of
 another app (CRM, POS Next, Nova Poshta) would replace that app's own translation. A text that ERPNext dropped because Frappe has it

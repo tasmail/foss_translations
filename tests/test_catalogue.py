@@ -16,11 +16,24 @@ import pytest
 from babel.messages.pofile import read_po
 
 TRANSLATIONS = Path(__file__).resolve().parent.parent / "foss_translations" / "translations"
-# Standard texts that Frappe 16 cuts on a number card or the sidebar of Home and Selling (approved by the owner).
+# Standard texts that Frappe 16 cuts on a number card or the sidebar of Home and Selling (approved by the owner), and
+# wrong standard ones: `Account` is the login of a mailbox for Frappe and the ledger account everywhere in ERPNext (the
+# section of Email Account keeps the word of Frappe); in Russian `No.` is "no", `Nos` "quantity", `To Bill` "packed".
+ACCOUNT = {"Account", "Account:Email Account"}
 EXCEPTIONS = {
-	"uk": {"Total Active Items", "Total Stock Value", "Sales Orders to Deliver", "Sales Orders to Bill"},
+	"uk": {
+		"Total Active Items",
+		"Total Stock Value",
+		"Sales Orders to Deliver",
+		"Sales Orders to Bill",
+		*ACCOUNT,
+	},
 	"de": set(),
-	"ru": set(),
+	"ru": {"No.", "No.:Title of the 'row number' column", "Nos", "To Bill", *ACCOUNT}
+	| {
+		f"To Bill:{doctype}"
+		for doctype in ("Delivery Note", "Purchase Order", "Purchase Receipt", "Sales Order")
+	},
 }
 # The sources of Frappe HR behind the screens of a payroll accountant: payroll, its reports, leave, the workspaces.
 PAYROLL_SCREENS = re.compile(
@@ -77,9 +90,8 @@ def test_the_rows_only_fill_the_gaps_of_the_standard_catalogues(lang):
 	assert len(standard) > 5000
 	# Frappe looks for `source:context` before the plain source, so a row with a context replaces the plain one too.
 	overridden = {key(row) for row in rows if key(row) in standard or row[0] in standard}
-	assert sorted(overridden - EXCEPTIONS[lang]) == []
-	# An exception that upstream no longer has is an ordinary row.
-	assert EXCEPTIONS[lang] <= set(keys) & standard
+	# Both ways: an exception that upstream no longer has is an ordinary row.
+	assert sorted(overridden) == sorted(EXCEPTIONS[lang])
 
 
 @pytest.mark.parametrize("lang", EXCEPTIONS)
