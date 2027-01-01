@@ -25,6 +25,7 @@ mkdir -p /tmp/upstream
 for app in frappe erpnext; do for lang in uk de ru; do
   curl -fsSL -o /tmp/upstream/$app.$lang.po https://raw.githubusercontent.com/frappe/$app/version-16/$app/locale/$lang.po
 done; done
+curl -fsSL -o /tmp/upstream/uom_data.json https://raw.githubusercontent.com/frappe/erpnext/version-16/erpnext/setup/setup_wizard/data/uom_data.json
 curl -fsSL -o /tmp/upstream/hrms.pot https://raw.githubusercontent.com/frappe/hrms/v16.62.0/hrms/locale/main.pot
 pip install babel pytest
 UPSTREAM_LOCALE=/tmp/upstream pytest
@@ -39,6 +40,13 @@ catalogue, CI turns red and our rows for its texts are dropped.
 
 A short word that another app translates in its own sense (`Base` of a VAT form, `Branch` of Nova Poshta) gets a third
 column, the context: for a label it is the name of the DocType, and the row works there only.
+
+## Units
+
+`Set`, `Bar` or `Link` is a unit of ERPNext and also a word of the screens. A print format asks for a unit with the
+context `UOM` and takes the plain word when there is no such row, so a unit whose standard word is wrong has a row with
+the context `UOM`, even when it equals the source (the German `Minute`). CI turns red when another standard unit starts
+to share its text with the screens.
 
 ## License
 

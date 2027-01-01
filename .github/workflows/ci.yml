@@ -28,6 +28,7 @@ jobs:
               curl -fsSL -o "$RUNNER_TEMP/upstream/$app.$lang.po" "https://raw.githubusercontent.com/frappe/$app/version-16/$app/locale/$lang.po"
             done
           done
+          curl -fsSL -o "$RUNNER_TEMP/upstream/uom_data.json" https://raw.githubusercontent.com/frappe/erpnext/version-16/erpnext/setup/setup_wizard/data/uom_data.json
           hrms=https://raw.githubusercontent.com/frappe/hrms
           curl -fsSL -o "$RUNNER_TEMP/upstream/hrms.pot" "$hrms/v16.62.0/hrms/locale/main.pot"
           # Frappe HR has no Ukrainian catalogue yet: from the day it has one, our rows must not replace its texts.

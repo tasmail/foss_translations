@@ -139,3 +139,11 @@ Your password was changed by {0},Ihr Passwort wurde von {0} geändert
 {0} Summary,Zusammenfassung {0}
 {0} voucher,{0} Beleg
 {0} vouchers,{0} Belege
+Bar,Bar,UOM
+Kilopound-Force,Kilopound-Force,UOM
+Link,Link,UOM
+Microgram/Litre,Mikrogramm/Liter,UOM
+Minute,Minute,UOM
+Quintal,Doppelzentner,UOM
+Set,Satz,UOM
+Unit,Einheit,UOM
