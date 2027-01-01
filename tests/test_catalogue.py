@@ -3,11 +3,13 @@
 
 Frappe merges the catalogues of the installed apps in install order (`frappe.translate.get_translations_from_apps`):
 a row for a text that `frappe/locale/<lang>.po` or `erpnext/locale/<lang>.po` already translates would replace the
-standard word on every screen. `UPSTREAM_LOCALE` is a folder with `frappe.<lang>.po`, `erpnext.<lang>.po`, `hrms.pot`
-and, once Frappe HR has a Ukrainian catalogue, `hrms.uk.po` (CI downloads them).
+standard word on every screen. `UPSTREAM_LOCALE` is a folder with `frappe.<lang>.po`, `erpnext.<lang>.po`, `hrms.pot`,
+`uom_data.json` (the standard units of ERPNext) and, once Frappe HR has a Ukrainian catalogue, `hrms.uk.po` (CI
+downloads them).
 """
 
 import csv
+import json
 import os
 import re
 from pathlib import Path
@@ -35,6 +37,73 @@ EXCEPTIONS = {
 		for doctype in ("Delivery Note", "Purchase Order", "Purchase Receipt", "Sales Order")
 	},
 }
+# Units of ERPNext that the standard catalogues translate by another meaning of the word (`Set` is "install", the German
+# `Minute` the minutes of a meeting) or by another unit. Their rows have the context `UOM`, the other meaning stays.
+UNITS = {
+	"uk": {
+		"Bar": "Бар",
+		"Link": "Лінк",
+		"Set": "Комплект",
+	},
+	"de": {
+		"Bar": "Bar",
+		"Kilopound-Force": "Kilopound-Force",
+		"Link": "Link",
+		"Microgram/Litre": "Mikrogramm/Liter",
+		"Minute": "Minute",
+		"Quintal": "Doppelzentner",
+		"Set": "Satz",
+		"Unit": "Einheit",
+	},
+	"ru": {
+		"Are": "Ар",
+		"Area": "Площадь",
+		"Bar": "Бар",
+		"Cable Length": "Кабельтов",
+		"Cable Length (UK)": "Кабельтов (Великобритания)",
+		"Cable Length (US)": "Кабельтов (США)",
+		"Calorie (Food)": "Калория (пищевая)",
+		"Cental": "Центал",
+		"Chain": "Чейн",
+		"Dram": "Драхма",
+		"Grain": "Гран",
+		"Hand": "Хенд",
+		"Link": "Линк",
+		"Pond": "Понд",
+		"Rod": "Род",
+		"Set": "Комплект",
+		"Stone": "Стоун",
+	},
+}
+# Units that share their text with the screens and are right there as well.
+SHARED_UNITS = {
+	"uk": {
+		"Area": "Площа",
+		"Day": "День",
+		"Minute": "Хвилина",
+		"Nos": "шт.",
+		"Percent": "Відсоток",
+		"Slug": "Слаг",
+		"Week": "Тиждень",
+	},
+	"de": {
+		"Area": "Fläche",
+		"Day": "Tag",
+		"Nos": "Stk",
+		"Percent": "Prozent",
+		"Slug": "Slug",
+		"Week": "Woche",
+	},
+	"ru": {
+		"Day": "День",
+		"Minute": "Минута",
+		"Nos": "шт.",
+		"Percent": "Процент",
+		"Slug": "Слаг",
+		"Week": "Неделя",
+	},
+}
+UNIT_DATA = "erpnext/setup/setup_wizard/data/uom_data.json"
 # The sources of Frappe HR behind the screens of a payroll accountant: payroll, its reports, leave, the workspaces.
 PAYROLL_SCREENS = re.compile(
 	r"hrms/("
@@ -83,7 +152,9 @@ def test_the_rows_only_fill_the_gaps_of_the_standard_catalogues(lang):
 	rows = read_rows(lang)
 	keys = [key(row) for row in rows]
 	assert rows and all(
-		len(row) in (2, 3) and all(row) and row[1].strip() and row[1] != row[0] for row in rows
+		# a row with a context may keep the source: it stops the fallback to the plain word
+		len(row) in (2, 3) and all(row) and row[1].strip() and (row[1] != row[0] or row[2:])
+		for row in rows
 	)
 	assert len(keys) == len(set(keys))
 	standard = standard_keys(lang)
@@ -91,13 +162,36 @@ def test_the_rows_only_fill_the_gaps_of_the_standard_catalogues(lang):
 	# Frappe looks for `source:context` before the plain source, so a row with a context replaces the plain one too.
 	overridden = {key(row) for row in rows if key(row) in standard or row[0] in standard}
 	# Both ways: an exception that upstream no longer has is an ordinary row.
-	assert sorted(overridden) == sorted(EXCEPTIONS[lang])
+	assert sorted(overridden) == sorted(EXCEPTIONS[lang] | {f"{unit}:UOM" for unit in UNITS[lang]})
 
 
 @pytest.mark.parametrize("lang", EXCEPTIONS)
 def test_the_placeholders_are_kept(lang):
 	for source, target, *_context in read_rows(lang):
 		assert sorted(re.findall(r"{[\w.]*}", source)) == sorted(re.findall(r"{[\w.]*}", target)), source
+
+
+@pytest.mark.parametrize("lang", UNITS)
+def test_a_unit_is_never_printed_as_a_word_of_the_screens(lang):
+	with open(Path(os.environ["UPSTREAM_LOCALE"]) / "uom_data.json", encoding="utf-8") as file:
+		units = {unit["uom_name"] for unit in json.load(file)}
+	assert len(units) > 200
+	words, shared = {}, set()
+	for app in ("frappe", "erpnext"):
+		with open(Path(os.environ["UPSTREAM_LOCALE"]) / f"{app}.{lang}.po", "rb") as file:
+			for message in read_po(file):
+				if not isinstance(message.id, str) or not message.id or message.context:
+					continue
+				if {path for path, _line in message.locations} - {UNIT_DATA}:
+					shared.add(message.id)
+				if message.string and not message.fuzzy:
+					words[message.id] = message.string
+	rows = {key(row): row[1] for row in read_rows(lang)}
+	words |= rows
+	doubtful = (units & shared) | {unit for unit in units if f"{unit}:UOM" in rows}
+	# As Frappe prints a unit: the row with the context, then the plain word.
+	printed = {unit: words.get(f"{unit}:UOM") or words.get(unit, unit) for unit in doubtful}
+	assert printed == UNITS[lang] | SHARED_UNITS[lang]
 
 
 def test_the_payroll_screens_are_in_ukrainian():

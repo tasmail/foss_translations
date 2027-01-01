@@ -1228,3 +1228,6 @@ Your password was changed by {0},Ваш пароль змінено корист
 {} Open,{} відкрито
 {} Pending,{} в очікуванні
 {} To Bill,{} в очікуванні рахунку
+Bar,Бар,UOM
+Link,Лінк,UOM
+Set,Комплект,UOM
