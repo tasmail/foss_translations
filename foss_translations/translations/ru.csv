@@ -1,5 +1,7 @@
 "A transaction for customer {0} is blocked by its credit limit. Current outstanding: {1}, credit limit: {2}","Операция для клиента {0} заблокирована из-за кредитного лимита. Текущая задолженность: {1}, кредитный лимит: {2}"
 A/C Payee,Только на счет получателя
+Account,Аккаунт,Email Account
+Account,Счет
 Address Details,Детали адреса
 Against Bill,По счету
 As on {0},По состоянию на {0}
@@ -28,8 +30,10 @@ Complete registration,Завершить регистрацию
 Computer-generated document · Printed on {0},Документ сформирован автоматически · Напечатано {0}
 Contact's Name,Контактное лицо
 Contra,Внутренняя проводка
+Customer Name:,Имя клиента:
 Customer's Name,Имя клиента
 Customer's PO No,Номер заказа клиента
+Customer:,Клиент:
 Date Updated,Дата обновления
 Day Book,Журнал операций за день
 "Dear Sir/Madam,",Уважаемые дамы и господа!
@@ -40,6 +44,7 @@ Driver's Number,Телефон водителя
 Due On,Оплатить до
 Enter this code to complete your login.,"Введите этот код, чтобы завершить вход."
 Expected Date End,Ожидаемая дата завершения
+Flow,Ассистент
 "Hello {0},<br>PFA your Statement Of Accounts from {1} to {2}.","Здравствуйте, {0}!<br>Во вложении выписка по вашему счету за период с {1} по {2}."
 "Hello {0},<br>PFA your Statement Of Accounts until {1}.","Здравствуйте, {0}!<br>Во вложении выписка по вашему счету на {1}."
 "Hi {0}, an account has been created for you at {1}. Before you can log in, you'll need to set your password.","Здравствуйте, {0}! Для вас создана учетная запись на {1}. Чтобы войти, сначала задайте пароль."
@@ -71,6 +76,9 @@ No purchase invoices in this period,За этот период нет счето
 No stock in hand,Нет запасов на складе
 No transactions in this period,За этот период нет операций
 No vouchers in this period,За этот период нет документов
+No.,№
+No.,№,Title of the 'row number' column
+Nos,шт.
 Not Due,Не просрочено
 Number of drafts,Количество черновиков
 Number of Updates,Количество обновлений
@@ -79,11 +87,13 @@ Order Number,Номер заказа
 Order Total,Сумма заказа
 Original Invoice,Исходный счет
 Our books show {0} ________________ Dr / Cr.,По данным нашего учета: {0} ________________ Дт / Кт.
+Paper Size,Размер бумаги
 Payment Advice,Уведомление об оплате
 PDC (Draft),Чек с будущей датой (черновик)
 Pending bills as on {0},Неоплаченные счета на {0}
 Pending Value,Стоимость остатка
 Percent Progress,"Прогресс, %"
+Pick columns,Выбрать столбцы
 Pick one party or one account in the report filters to print a ledger statement with running balance.,"Чтобы напечатать выписку с текущим сальдо, выберите в фильтрах отчета одного контрагента или один счет."
 "Please confirm this balance by {0}. If it does not agree with your books, please send us your statement of account for the period so that we can reconcile the difference.","Просим подтвердить это сальдо до {0}. Если оно не совпадает с вашим учетом, пришлите нам вашу выписку по счету за этот период, чтобы мы могли сверить расхождения."
 "Please resolve the errors in the Error Log, then book the failed invoices with a new Process Deferred Accounting. Failed run: {0}","Устраните ошибки из журнала ошибок, затем проведите неудавшиеся счета новым документом «Обработка отложенного учета». Неудачный запуск: {0}"
@@ -131,10 +141,16 @@ This invitation expires in 1 day.,Срок действия этого приг�
 This invitation expires in {0} days.,Срок действия этого приглашения истекает через {0} дн.
 This invitation has expired,Срок действия этого приглашения истек
 Time Updated,Время обновления
+To Bill,К выставлению счета
+To Bill,К выставлению счета,Delivery Note
+To Bill,К выставлению счета,Purchase Order
+To Bill,К выставлению счета,Purchase Receipt
+To Bill,К выставлению счета,Sales Order
 Total (credit),Итого (кредит)
 Total (debit),Итого (дебет)
 Total Excl. Tax,Итого без налога
 Typst block — content appears in the PDF,Блок Typst — содержимое появится в PDF
+Ukraine,Украина
 Unsubscribe from this campaign,Отписаться от этой кампании
 Update Reminder,Напоминание об обновлении
 Voucher Date,Дата документа

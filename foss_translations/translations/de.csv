@@ -25,8 +25,10 @@ Commented by,Kommentiert von
 Company,Unternehmen
 Construction / Real Estate,Bau / Immobilien
 Contact's Name,Name des Kontakts
+Customer Name:,Kundenname:
 Customer's Name,Name des Kunden
 Customer's PO No,Bestellnummer des Kunden
+Customer:,Kunde:
 Date Updated,Aktualisiert am
 "Dear Sir/Madam,","Sehr geehrte Damen und Herren,"
 Deliver By,Liefern bis
@@ -36,6 +38,7 @@ Due On,Fällig am
 E-commerce,E-Commerce
 Excel / Spreadsheets,Excel / Tabellenkalkulation
 Expected Date End,Voraussichtliches Enddatum
+Flow,Assistent
 Food & Beverage,Lebensmittel und Getränke
 Healthcare,Gesundheitswesen
 "Hello {0},<br>PFA your Statement Of Accounts from {1} to {2}.","Hallo {0},<br>anbei erhalten Sie Ihren Kontoauszug vom {1} bis zum {2}."
@@ -66,11 +69,13 @@ Order Number,Auftragsnummer
 Order Total,Auftragssumme
 Original Invoice,Ursprüngliche Rechnung
 Our books show {0} ________________ Dr / Cr.,Nach unseren Büchern: {0} ________________ Soll / Haben.
+Paper Size,Papierformat
 Payment Advice,Zahlungsavis
 PDC (Draft),Vordatierter Scheck (Entwurf)
 Pending bills as on {0},Offene Rechnungen zum {0}
 Pending Value,Ausstehender Wert
 Percent Progress,Fortschritt in %
+Pick columns,Spalten auswählen
 Pick one party or one account in the report filters to print a ledger statement with running balance.,"Wählen Sie in den Berichtsfiltern eine Partei oder ein Konto aus, um einen Kontoauszug mit laufendem Saldo zu drucken."
 "Please confirm this balance by {0}. If it does not agree with your books, please send us your statement of account for the period so that we can reconcile the difference.","Bitte bestätigen Sie diesen Saldo bis zum {0}. Falls er nicht mit Ihren Büchern übereinstimmt, senden Sie uns bitte Ihren Kontoauszug für den Zeitraum, damit wir die Differenz klären können."
 "Please resolve the errors in the Error Log, then book the failed invoices with a new Process Deferred Accounting. Failed run: {0}",Bitte beheben Sie die Fehler im Fehlerprotokoll und buchen Sie die fehlgeschlagenen Rechnungen mit einem neuen Beleg „Rechnungsabgrenzung verarbeiten“. Fehlgeschlagener Lauf: {0}

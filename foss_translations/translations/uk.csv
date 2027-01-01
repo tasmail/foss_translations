@@ -15,6 +15,8 @@ A {0} exists between {1} and {2} (,{0} уже існує за період з {1
 A/C Payee,Тільки на рахунок отримувача
 Absent,Відсутній
 Absent Days,Дні відсутності
+Account,Обліковий запис,Email Account
+Account,Рахунок
 "Account type should be set {0} for payroll payable account {1}, please set and try again",Для рахунку розрахунків із працівниками {1} потрібен тип рахунку {0}. Задайте його й спробуйте ще раз
 Accounting & Payment,Облік і виплата
 Accounting Reports,Бухгалтерські звіти
@@ -34,8 +36,10 @@ Actual balances aren't available because the leave application spans over differ
 Add a leave type,Додайте тип відпустки
 Add a salary component,Додайте компонент зарплати
 Add an Existing Asset,Додати наявний актив
+Add Employee,Додати працівника
 Add Section with Tabs,Додати розділ із вкладками
 Add unused leaves from previous allocations,Додати невикористані дні з попередніх нарахувань
+Add your employees,Додайте працівників
 Add-ons,Доповнення
 Added tax components from the Salary Component master as the salary structure didn't have any tax component.,"Додано податкові компоненти з довідника компонентів зарплати, бо в структурі зарплати їх не було."
 Additional Amount,Додаткова сума
@@ -87,6 +91,7 @@ Apply for Leave,Подати заяву на відпустку
 Apprentice,Учень
 Approval,Погодження
 Approve a leave request,Погодьте заяву на відпустку
+Approve an expense claim and pay the employee back.,Погодьте звіт про витрати й відшкодуйте кошти працівникові.
 Approved,Схвалено
 Approvers,Відповідальні за погодження
 Apr,Квіт
@@ -137,14 +142,24 @@ Bill-wise Pending,Неоплачені рахунки
 Billed To,Платник
 Bimonthly,Двічі на місяць
 BOM Stock Report,Звіт про залишки за специфікаціями
+Branch,Філія,Appraisal Cycle
+Branch,Філія,Appraisee
+Branch,Філія,Branch
 Branch,Філія,Bulk Salary Structure Assignment
 Branch,Філія,Employee
+Branch,Філія,Employee Attendance Tool
+Branch,Філія,Employee Internal Work History
+Branch,Філія,Job Offer
+Branch,Філія,Leave Control Panel
 Branch,Філія,Payroll Entry
+Branch,Філія,SMS Center
 Branch,Філія,Salary Slip
+Branch,Філія,Shift Assignment Tool
 Branch: {0},Філія: {0}
 Broken Links Report,Звіт про непрацюючі посилання
 Browse Apps,Каталог додатків
 Build a salary structure,Складіть структуру зарплати
+"Build a salary structure, assign it and run payroll.","Створіть структуру зарплати, призначте її та нарахуйте зарплату."
 Bulk Assignments,Масове призначення
 Bulk Salary Structure Assignment,Масове призначення структури зарплати
 Bundle leave types into a policy,Об’єднайте типи відпусток у правила
@@ -242,8 +257,10 @@ CTC Missing for Employee,Для працівника не вказано вит�
 Currency of selected Income Tax Slab should be {0} instead of {1},"Валюта вибраної шкали податку на доходи має бути {0}, а не {1}"
 Current Month Income Tax,ПДФО поточного місяця
 Current Payroll Period,Поточний розрахунковий період
+Customer Name:,Назва клієнта:
 Customer's Name,Назва клієнта
 Customer's PO No,Номер замовлення клієнта
+Customer:,Клієнт:
 Cycles,Цикли
 Daily Work Summary Group,Група щоденних звітів про роботу
 Daily Work Summary Replies,Відповіді на щоденні звіти про роботу
@@ -258,6 +275,7 @@ Debit A/C Number,Рахунок дебету
 Dec,Груд
 Deduct Full Tax on Selected Payroll Date,Утримати весь податок на вибрану дату нарахування
 Deduct Tax For Unsubmitted Tax Exemption Proof,"Утримувати податок, якщо не подано підтвердження податкової пільги"
+Deduct the right tax,Правильне утримання податків
 Deduction,Утримання
 Deduction Reports,Звіти про утримання
 Deductions,Утримання
@@ -266,6 +284,7 @@ Default Amount,Сума за замовчуванням
 Default Bank / Cash account will be automatically updated in Salary Journal Entry when this mode is selected.,"Якщо вибрано цей спосіб, рахунок банку або каси буде автоматично підставлено в запис журналу із зарплати."
 Default Payroll Payable Account,Рахунок розрахунків із працівниками за замовчуванням
 Default Shift,Зміна за замовчуванням
+"Define a shift, put an employee on it and mark their attendance.","Створіть зміну, призначте на неї працівника й відмітьте явку."
 Define Asset Category,Визначити категорію активів
 Deliver By,Доставити до
 Delivery Trends,Тенденції доставки
@@ -384,6 +403,7 @@ Finished Items,Готові вироби
 First Day,Перший день
 Fiscal Year {0} not found,Фінансовий рік {0} не знайдено
 Flexible Benefits,Гнучкі виплати
+Flow,Асистент
 Follow via Email,Повідомляти електронною поштою
 Food & Beverage,Продукти харчування та напої
 "For a day of leave taken, if you still pay (say) 50% of the daily salary, then enter 0.50 in this field.","Якщо за день відпустки ви виплачуєте, наприклад, 50 % денної зарплати, укажіть тут 0,50."
@@ -405,6 +425,7 @@ Full-time,Повний робочий час
 Future dates not allowed,Майбутні дати не дозволено
 Future Income Tax,Майбутній ПДФО
 Get Employees,Отримати працівників
+Get to know Frappe HR,Знайомство з Frappe HR
 Give an employee leave,Нарахуйте працівнику відпустку
 Grade,Розряд
 Gross Pay,Нараховано
@@ -424,6 +445,7 @@ Healthcare,Охорона здоров'я
 "Hello {0},<br>PFA your Statement Of Accounts until {1}.","Вітаємо, {0}!<br>У вкладенні виписка з вашого рахунку станом на {1}."
 Hide Price for Guest,Приховувати ціну від гостей
 Hide Variants,Приховувати варіанти
+Hire your first employee,Найміть першого працівника
 Holiday List Assignment,Призначення календаря святкових днів
 Holiday List Assignment for {0} already exists for date {1}: {2},Призначення календаря святкових днів для {0} на дату {1} уже існує: {2}
 Holiday List End,Кінець календаря святкових днів
@@ -604,6 +626,7 @@ Login Required to View Products,Для перегляду товарів пот�
 LWP Days Reversed ({0}) does not match actual Payroll Corrections total ({1}) for employee {2} from {3} to {4},Кількість повернутих днів без збереження зарплати ({0}) не збігається із сумою коригувань зарплати ({1}) для працівника {2} за період з {3} по {4}
 Make Bank Entry,Створити банківський запис
 Manage Stock Movements,Керувати рухом запасів
+Manage time off,Керування відпустками
 Mandatory Benefit Application,Заява на виплату обов’язкова
 Mandatory fields required in {0},У {0} потрібно заповнити обов’язкові поля
 Manufacturing module is all set up!,Модуль «Виробництво» налаштовано!
@@ -697,9 +720,18 @@ Only expired allocation can be cancelled,"Скасувати можна лише
 Only Leave Applications with status 'Approved' and 'Rejected' can be submitted,Провести можна лише заяви на відпустку зі статусом «Схвалено» або «Відхилено»
 Only users with the {0} role can create backdated leave applications,Створювати заяви на відпустку минулою датою можуть лише користувачі з роллю {0}
 Open <strong>Frappe Builder</strong>,Відкрити <strong>Frappe Builder</strong>
+"Open a job, add an applicant and make them an offer.","Відкрийте вакансію, додайте кандидата й зробіть пропозицію."
 Open Employee Leave Balance,Відкрити залишок відпусток працівників
+Open Expenses,Відкрити витрати
+Open Leaves,Відкрити відпустки
 Open Now,Відкрити
+Open Payroll,Відкрити зарплату
+Open Performance,Відкрити оцінювання персоналу
+Open Recruitment,Відкрити підбір персоналу
 Open Salary Register,Відкрити зарплатну відомість
+Open Shift & Attendance,Відкрити зміни та облік явки
+Open Tax & Benefits,Відкрити податки та виплати
+Open Tenure,Відкрити кадрові зміни
 Open ToDos,Відкриті завдання
 Opportunities via Campaigns,Можливості за кампаніями
 Opportunity Trends,Тенденції можливостей
@@ -720,6 +752,7 @@ Overtime Slip Step,Етап листків надурочних годин
 Overtime Slip submission is queued. It may take a few minutes,Проведення листків надурочних годин поставлено в чергу. Це може тривати кілька хвилин
 Overwrite Salary Structure Amount,Замінити суму зі структури зарплати
 Overwrite Salary Structure Amount is disabled as the Salary Component: {0} not part of the Salary Structure: {1},"Параметр «Замінити суму зі структури зарплати» вимкнено, бо компонента зарплати {0} немає в структурі зарплати {1}"
+Paper Size,Розмір паперу
 Part-time,Неповний робочий час
 Particulars,Опис операції
 Password Policy,Правило створення пароля
@@ -765,6 +798,7 @@ Percent of CTC (%),Частка витрат на працівника (%)
 Percent Progress,"Прогрес, %"
 Performance,Оцінювання персоналу
 Permission Manager,Менеджер дозволів
+Pick columns,Вибрати колонки
 Pick one party or one account in the report filters to print a ledger statement with running balance.,"Щоб надрукувати виписку з поточним сальдо, виберіть у фільтрах звіту одного контрагента або один рахунок."
 Piecework,Відрядна робота
 Please assign a Salary Structure for Employee {0} applicable from or before {1} first,"Спочатку призначте працівнику {0} структуру зарплати, що діє з {1} або раніше"
@@ -850,6 +884,7 @@ Retrying allocations,Повторення нарахувань
 Return Invoice,Повернення чека
 Review Chart of Accounts,Переглянути план рахунків
 Review Fixed Asset Accounts,Переглянути рахунки основних засобів
+Review performance,Оцінювання роботи працівників
 Review Stock Settings,Переглянути параметри запасів
 Review the salary register,Перегляньте зарплатну відомість
 Role Allowed to Create Backdated Leave Application,"Роль, якій дозволено створювати заяви на відпустку минулою датою"
@@ -932,11 +967,15 @@ Services / Consulting,Послуги / консалтинг
 Set Assignment Details,Параметри призначення
 Set opening balances for earnings and taxes from the previous employer,Укажіть початкові суми нарахувань і податків від попереднього роботодавця
 Set the Payment Account in {0} before making the bank entry,"Перш ніж створювати банківський запис, укажіть рахунок оплати в {0}"
+"Set the payroll period and tax slabs, and record what employees declare.","Задайте розрахунковий період і шкалу податку та внесіть дані, які заявляють працівники."
 Set Up a Company,Налаштувати компанію
+Set up what employees are measured on and run an appraisal cycle.,Визначте показники оцінювання та проведіть цикл оцінювання.
 Set up your Warehouse,Налаштувати склад
 Set your holidays,Задайте святкові та вихідні дні
+"Set your holidays and leave types, give leave and approve a request.","Задайте святкові та вихідні дні й види відпусток, нарахуйте дні відпустки та погодьте заяву."
 Set {0} for selected employees,Задати {0} для вибраних працівників
 Settings - {0},Налаштування: {0}
+Settle employee expenses,Розрахунки за витратами працівників
 Setup a Warehouse,Налаштувати склад
 Setup Your Letterhead,Налаштувати фірмовий бланк
 Shared document with the user {0} with 'Submit' permission,Користувачу {0} надано доступ до документа з правом «Провести»
@@ -1018,6 +1057,7 @@ The first Approver in the list will be set as the default Approver.,Перший
 The fraction of Daily Salary per Leave should be between 0 and 1,Частка денної зарплати за день відпустки має бути від 0 до 1
 The fraction of daily wages to be paid for half-day attendance,"Частка денної зарплати, що виплачується за половину відпрацьованого дня"
 The list of pending bills is given below.,Перелік неоплачених рахунків наведено нижче.
+"The people you manage, with their joining date, department and reporting manager. See [Employee](https://docs.frappe.io/hr/employee).","Ваші працівники: дата прийняття, підрозділ і безпосередній керівник. Див. [Працівник](https://docs.frappe.io/hr/employee)."
 The period from {0} to {1} cannot be longer than {2} days.,Період з {0} по {1} не може бути довшим за {2} днів.
 "The salary slip emailed to the employee will be password protected, the password will be generated based on the password policy.","Розрахунковий листок, надісланий працівнику, буде захищено паролем, створеним за правилом."
 The Selling Module is all set up!,Модуль «Продаж» налаштовано!
@@ -1083,10 +1123,13 @@ Total salary booked for this employee from the beginning of the year (payroll pe
 Total Salary Structure,Структур зарплати
 Total Stock Value,Вартість запасів
 Total working hours should not be greater than max working hours {0},Загальна кількість робочих годин не може перевищувати {0}
+Track attendance and shifts,Облік явки та змін
 Track Material Request,Відстежувати заявку на матеріали
+Track the joining tasks for a new hire and the exit tasks when someone leaves.,Ведіть завдання під час прийняття нового працівника та під час звільнення.
 Training,Навчання
 Transactions cannot be created for an Inactive Employee {0}.,Не можна створити операції для неактивного працівника {0}.
 Travel Request,Заява на відрядження
+Ukraine,Україна
 Unmarked days,Невідмічені дні
 Unused leaves,Невикористані дні
 Update Reminder,Нагадування про оновлення
@@ -1116,6 +1159,7 @@ Website Item Fields,Поля товару на сайті
 Website Item Groups,Групи товарів на сайті
 Website Item Name,Назва товару на сайті
 Website Warehouse,Склад для сайту
+Welcome and see off employees,Прийняття та звільнення працівників
 Welcome Workspace,Стартова сторінка
 What you bill your customers each month.,"Сума рахунків, виставлених клієнтам, по місяцях."
 "What your stock is worth, by item group.",Вартість запасів за групами номенклатури.
